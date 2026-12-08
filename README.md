@@ -1,23 +1,22 @@
 <p align="center">
-  <img src="public/speechsense-mark.svg" width="76" alt="SpeechSense logo">
+  <img src="public/speechsense-mark.svg" alt="SpeechSense logo" width="76">
 </p>
 
 <h1 align="center">SpeechSense</h1>
-<p align="center"><strong>Every Voice. Every Language.</strong></p>
-<p align="center">A multilingual workspace for turning recordings into editable transcripts and subtitles.</p>
+
+<p align="center"><strong>Multilingual speech-to-text, with editable transcripts and subtitle export</strong></p>
 
 <p align="center">
-  <a href="https://speechsense-transcribe.vercel.app/"><img alt="Open SpeechSense" src="https://img.shields.io/badge/Live_Demo-Vercel-202024?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://speechsense-transcribe.vercel.app/"><img alt="Open SpeechSense on Vercel" src="https://img.shields.io/badge/Live_Demo-Vercel-15803D?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
   <img alt="Next.js frontend" src="https://img.shields.io/badge/Frontend-Next.js-202024?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white">
-  <img alt="FastAPI backend" src="https://img.shields.io/badge/Backend-FastAPI-047C6E?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
-  <img alt="Whisper speech recognition" src="https://img.shields.io/badge/ASR-Whisper-A65A47?style=for-the-badge">
-  <img alt="Neon PostgreSQL database" src="https://img.shields.io/badge/Database-Neon_PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/Code-MIT-5B4B98?style=for-the-badge"></a>
+  <img alt="FastAPI backend" src="https://img.shields.io/badge/API-FastAPI-047C6E?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
+  <img alt="Whisper speech recognition" src="https://img.shields.io/badge/Speech-Whisper-A64A36?style=for-the-badge">
+  <img alt="Neon PostgreSQL" src="https://img.shields.io/badge/Database-Neon_PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
 </p>
 
 ---
 
-## Overview
+## 📌 Overview
 
 SpeechSense takes audio or video and produces a timestamped transcript with multilingual Whisper. The recording library lets you review uncertain passages, edit segments against the timeline, search for a moment, and export subtitles.
 
@@ -25,16 +24,16 @@ SpeechSense takes audio or video and produces a timestamped transcript with mult
 
 Create an account and upload a short clip to try it. On the hosted version, uploads are limited to **4 MB and 2 minutes**. Sign-up, sign-in, real audio transcription, and playback of retained recordings were verified on the public deployment.
 
-## Features
+## ✨ Key features
 
-- **Multilingual transcription:** use automatic language detection or choose a language, then jump to transcript segments by timestamp.
-- **Review and export:** edit transcript cues, review flagged segments, and export SRT, WebVTT, TXT, or JSON.
-- **Private recording library:** sign in to see your own recordings, search transcripts, and decide whether to keep the original media for playback.
-- **Microphone studio:** the app includes chunked WebSocket recording and provisional captions. The hosted smoke test covers file uploads, not microphone streaming.
-- **Translation and meaning search:** the code supports additional models for translation and semantic search. These can need separate model downloads and are not part of the hosted smoke test.
-- **Model research:** training code, a Whisper tiny LoRA adapter, model cards, and multilingual benchmark reports are included.
+- 🎙️ **Multilingual transcription:** use automatic language detection or choose a language, then jump to transcript segments by timestamp.
+- ✍️ **Review and export:** edit transcript cues, review flagged segments, and export SRT, WebVTT, TXT, or JSON.
+- 🔒 **Private recording library:** sign in to see your own recordings, search transcripts, and decide whether to keep the original media for playback.
+- 🎧 **Microphone studio:** the app includes chunked WebSocket recording and provisional captions. The hosted smoke test covers file uploads, not microphone streaming.
+- 🌐 **Translation and meaning search:** the code supports additional models for translation and semantic search. These can need separate model downloads and are not part of the hosted smoke test.
+- 📊 **Model research:** training code, a Whisper tiny LoRA adapter, model cards, and multilingual benchmark reports are included.
 
-## Tech stack
+## 🛠️ Technology stack
 
 | Layer | Technology |
 | --- | --- |
@@ -46,7 +45,7 @@ Create an account and upload a short clip to try it. On the hosted version, uplo
 | Database | Neon PostgreSQL on Vercel; SQLite for local development |
 | Deployment | Vercel serves Next.js and the same-origin Python API |
 
-## Architecture
+## 🧩 Architecture
 
 ```mermaid
 flowchart LR
@@ -59,7 +58,7 @@ flowchart LR
 
 Next.js serves the workspace and proxies API requests to the Python function. Whisper generates the timed transcript. Neon stores the account, transcript, and original audio when the user chooses to retain it.
 
-## Run locally
+## 🚀 Run locally
 
 Use Python **3.12** and Node.js **24**. In PowerShell, from the repo root:
 
@@ -87,7 +86,7 @@ Open [localhost:3000](http://localhost:3000/). The first transcription may downl
 
 Do not commit database URLs, JWT signing keys, model credentials, recordings, or local databases.
 
-## Tests and research
+## 🧪 Tests and research
 
 ```sh
 python -m unittest discover -s tests -v
@@ -101,7 +100,7 @@ npm run build
 - [Evaluation attribution](docs/evidence/ATTRIBUTION.md)
 - [Whisper adapter notice](artifacts/whisper-tiny-lora/NOTICE.md)
 
-## Project structure
+## 📁 Project structure
 
 | Path | Purpose |
 | --- | --- |
