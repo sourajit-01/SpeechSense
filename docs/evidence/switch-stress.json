@@ -1,0 +1,1108 @@
+{
+  "model": "Systran/faster-whisper-tiny",
+  "revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+  "engine": "baseline",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "threads": 4,
+  "model_load_seconds": 2.095992600021418,
+  "denoise": false,
+  "synthetic_noise_snr_db": null,
+  "peak_process_rss_mib": 311.7734375,
+  "peak_gpu_allocation_mib": null,
+  "manifest_sha256": "1bec45df84f642fafcb2e446e6afc9479c587b62fbf31823c45195e920ef645f",
+  "metrics": {
+    "all": {
+      "utterances": 8,
+      "audio_seconds": 169.64,
+      "wer": 0.6749311294765841,
+      "cer": 0.5715705765407555,
+      "substitutions": 143,
+      "deletions": 100,
+      "insertions": 2,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 1.8590427500021178,
+      "p95_seconds": 9.63777671498683,
+      "rtf": 0.1787907197594317,
+      "top_substitutions": [
+        {
+          "reference": "the",
+          "hypothesis": "a",
+          "count": 2
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "sinatra",
+          "count": 2
+        },
+        {
+          "reference": "glowing",
+          "hypothesis": "growing",
+          "count": 2
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "the splinters",
+          "count": 2
+        },
+        {
+          "reference": "year",
+          "hypothesis": "years",
+          "count": 1
+        },
+        {
+          "reference": "ग्रीनलैंड को बहुत कम जगह बसाया गया था नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था और आगे पश्चिम की यात्रा करते समय ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया",
+          "hypothesis": "greenland was very close when he was 20 years old and he said that he has come out of the area for ice lens and he was also able to get back to greenland as well all the hours",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world say",
+          "count": 1
+        },
+        {
+          "reference": "letter",
+          "hypothesis": "weather",
+          "count": 1
+        },
+        {
+          "reference": "to",
+          "hypothesis": "so",
+          "count": 1
+        },
+        {
+          "reference": "byron ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं",
+          "hypothesis": "fire koochkar egentia shao saal se purane saman ko antik ketor parvashit karthi hai",
+          "count": 1
+        },
+        {
+          "reference": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है",
+          "hypothesis": "television reporter may plants in ikan ne vala safei duma dikaya gayar",
+          "count": 1
+        },
+        {
+          "reference": "year জার্মানির অনেক বেক করা খাবারগুলিতে বাদাম হ্যাজনেলট এবং অন্যান্য বাদামের উপাদান পাওয়া যায় পছন্দের কেকগুলি প্রায়শই একটি কাপ ভরা কফির",
+          "hypothesis": "years jarmani on a big karakabad bullete badaam hazneelt evoong onnan badaam upadam phajaai 室業界 醫院 醫 室業界 醫院 醫院 醫",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "the",
+          4
+        ],
+        [
+          "है",
+          3
+        ],
+        [
+          "कुछ",
+          2
+        ],
+        [
+          "से",
+          2
+        ],
+        [
+          "all",
+          2
+        ],
+        [
+          "nouns",
+          2
+        ],
+        [
+          "cabbage",
+          2
+        ],
+        [
+          "juice",
+          2
+        ],
+        [
+          "changes",
+          2
+        ],
+        [
+          "color",
+          2
+        ],
+        [
+          "depending",
+          2
+        ],
+        [
+          "on",
+          2
+        ]
+      ],
+      "top_insertions": [
+        [
+          "a",
+          1
+        ],
+        [
+          "world",
+          1
+        ]
+      ]
+    },
+    "language/hi": {
+      "utterances": 4,
+      "audio_seconds": 80.56,
+      "wer": 0.694300518134715,
+      "cer": 0.5767716535433071,
+      "substitutions": 75,
+      "deletions": 58,
+      "insertions": 1,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 1.372866250007064,
+      "p95_seconds": 1.9621509649965445,
+      "rtf": 0.07143164349554218,
+      "top_substitutions": [
+        {
+          "reference": "year",
+          "hypothesis": "years",
+          "count": 1
+        },
+        {
+          "reference": "ग्रीनलैंड को बहुत कम जगह बसाया गया था नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था और आगे पश्चिम की यात्रा करते समय ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया",
+          "hypothesis": "greenland was very close when he was 20 years old and he said that he has come out of the area for ice lens and he was also able to get back to greenland as well all the hours",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world say",
+          "count": 1
+        },
+        {
+          "reference": "letter",
+          "hypothesis": "weather",
+          "count": 1
+        },
+        {
+          "reference": "to",
+          "hypothesis": "so",
+          "count": 1
+        },
+        {
+          "reference": "the",
+          "hypothesis": "a",
+          "count": 1
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "sinatra",
+          "count": 1
+        },
+        {
+          "reference": "glowing",
+          "hypothesis": "growing",
+          "count": 1
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "the splinters",
+          "count": 1
+        },
+        {
+          "reference": "byron ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं",
+          "hypothesis": "fire koochkar egentia shao saal se purane saman ko antik ketor parvashit karthi hai",
+          "count": 1
+        },
+        {
+          "reference": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है",
+          "hypothesis": "television reporter may plants in ikan ne vala safei duma dikaya gayar",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "है",
+          3
+        ],
+        [
+          "कुछ",
+          2
+        ],
+        [
+          "से",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "अणुओं",
+          1
+        ],
+        [
+          "में",
+          1
+        ],
+        [
+          "अस्थिर",
+          1
+        ],
+        [
+          "केंद्रक",
+          1
+        ],
+        [
+          "होता",
+          1
+        ],
+        [
+          "जिसका",
+          1
+        ],
+        [
+          "मतलब",
+          1
+        ],
+        [
+          "यह",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "a",
+          1
+        ]
+      ]
+    },
+    "duration/15s+": {
+      "utterances": 7,
+      "audio_seconds": 158.53,
+      "wer": 0.6488095238095238,
+      "cer": 0.5469255663430421,
+      "substitutions": 131,
+      "deletions": 85,
+      "insertions": 2,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 1.7117453000100795,
+      "p95_seconds": 9.710398869987692,
+      "rtf": 0.1786647164574266,
+      "top_substitutions": [
+        {
+          "reference": "the",
+          "hypothesis": "a",
+          "count": 2
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "sinatra",
+          "count": 2
+        },
+        {
+          "reference": "glowing",
+          "hypothesis": "growing",
+          "count": 2
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "the splinters",
+          "count": 2
+        },
+        {
+          "reference": "year",
+          "hypothesis": "years",
+          "count": 1
+        },
+        {
+          "reference": "ग्रीनलैंड को बहुत कम जगह बसाया गया था नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था और आगे पश्चिम की यात्रा करते समय ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया",
+          "hypothesis": "greenland was very close when he was 20 years old and he said that he has come out of the area for ice lens and he was also able to get back to greenland as well all the hours",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world say",
+          "count": 1
+        },
+        {
+          "reference": "letter",
+          "hypothesis": "weather",
+          "count": 1
+        },
+        {
+          "reference": "to",
+          "hypothesis": "so",
+          "count": 1
+        },
+        {
+          "reference": "byron ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं",
+          "hypothesis": "fire koochkar egentia shao saal se purane saman ko antik ketor parvashit karthi hai",
+          "count": 1
+        },
+        {
+          "reference": "year জার্মানির অনেক বেক করা খাবারগুলিতে বাদাম হ্যাজনেলট এবং অন্যান্য বাদামের উপাদান পাওয়া যায় পছন্দের কেকগুলি প্রায়শই একটি কাপ ভরা কফির",
+          "hypothesis": "years jarmani on a big karakabad bullete badaam hazneelt evoong onnan badaam upadam phajaai 室業界 醫院 醫 室業界 醫院 醫院 醫",
+          "count": 1
+        },
+        {
+          "reference": "একজন শুধুমাত্র আশ্চর্য",
+          "hypothesis": "all now is",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "है",
+          3
+        ],
+        [
+          "कुछ",
+          2
+        ],
+        [
+          "से",
+          2
+        ],
+        [
+          "all",
+          2
+        ],
+        [
+          "nouns",
+          2
+        ],
+        [
+          "এই",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "अणुओं",
+          1
+        ],
+        [
+          "में",
+          1
+        ],
+        [
+          "अस्थिर",
+          1
+        ],
+        [
+          "केंद्रक",
+          1
+        ],
+        [
+          "होता",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "a",
+          1
+        ],
+        [
+          "world",
+          1
+        ]
+      ]
+    },
+    "condition/constructed between-utterance switch": {
+      "utterances": 8,
+      "audio_seconds": 169.64,
+      "wer": 0.6749311294765841,
+      "cer": 0.5715705765407555,
+      "substitutions": 143,
+      "deletions": 100,
+      "insertions": 2,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 1.8590427500021178,
+      "p95_seconds": 9.63777671498683,
+      "rtf": 0.1787907197594317,
+      "top_substitutions": [
+        {
+          "reference": "the",
+          "hypothesis": "a",
+          "count": 2
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "sinatra",
+          "count": 2
+        },
+        {
+          "reference": "glowing",
+          "hypothesis": "growing",
+          "count": 2
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "the splinters",
+          "count": 2
+        },
+        {
+          "reference": "year",
+          "hypothesis": "years",
+          "count": 1
+        },
+        {
+          "reference": "ग्रीनलैंड को बहुत कम जगह बसाया गया था नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था और आगे पश्चिम की यात्रा करते समय ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया",
+          "hypothesis": "greenland was very close when he was 20 years old and he said that he has come out of the area for ice lens and he was also able to get back to greenland as well all the hours",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world say",
+          "count": 1
+        },
+        {
+          "reference": "letter",
+          "hypothesis": "weather",
+          "count": 1
+        },
+        {
+          "reference": "to",
+          "hypothesis": "so",
+          "count": 1
+        },
+        {
+          "reference": "byron ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं",
+          "hypothesis": "fire koochkar egentia shao saal se purane saman ko antik ketor parvashit karthi hai",
+          "count": 1
+        },
+        {
+          "reference": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है",
+          "hypothesis": "television reporter may plants in ikan ne vala safei duma dikaya gayar",
+          "count": 1
+        },
+        {
+          "reference": "year জার্মানির অনেক বেক করা খাবারগুলিতে বাদাম হ্যাজনেলট এবং অন্যান্য বাদামের উপাদান পাওয়া যায় পছন্দের কেকগুলি প্রায়শই একটি কাপ ভরা কফির",
+          "hypothesis": "years jarmani on a big karakabad bullete badaam hazneelt evoong onnan badaam upadam phajaai 室業界 醫院 醫 室業界 醫院 醫院 醫",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "the",
+          4
+        ],
+        [
+          "है",
+          3
+        ],
+        [
+          "कुछ",
+          2
+        ],
+        [
+          "से",
+          2
+        ],
+        [
+          "all",
+          2
+        ],
+        [
+          "nouns",
+          2
+        ],
+        [
+          "cabbage",
+          2
+        ],
+        [
+          "juice",
+          2
+        ],
+        [
+          "changes",
+          2
+        ],
+        [
+          "color",
+          2
+        ],
+        [
+          "depending",
+          2
+        ],
+        [
+          "on",
+          2
+        ]
+      ],
+      "top_insertions": [
+        [
+          "a",
+          1
+        ],
+        [
+          "world",
+          1
+        ]
+      ]
+    },
+    "code_switch/Hindi–English": {
+      "utterances": 4,
+      "audio_seconds": 80.56,
+      "wer": 0.694300518134715,
+      "cer": 0.5767716535433071,
+      "substitutions": 75,
+      "deletions": 58,
+      "insertions": 1,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 1.372866250007064,
+      "p95_seconds": 1.9621509649965445,
+      "rtf": 0.07143164349554218,
+      "top_substitutions": [
+        {
+          "reference": "year",
+          "hypothesis": "years",
+          "count": 1
+        },
+        {
+          "reference": "ग्रीनलैंड को बहुत कम जगह बसाया गया था नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था और आगे पश्चिम की यात्रा करते समय ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया",
+          "hypothesis": "greenland was very close when he was 20 years old and he said that he has come out of the area for ice lens and he was also able to get back to greenland as well all the hours",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world say",
+          "count": 1
+        },
+        {
+          "reference": "letter",
+          "hypothesis": "weather",
+          "count": 1
+        },
+        {
+          "reference": "to",
+          "hypothesis": "so",
+          "count": 1
+        },
+        {
+          "reference": "the",
+          "hypothesis": "a",
+          "count": 1
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "sinatra",
+          "count": 1
+        },
+        {
+          "reference": "glowing",
+          "hypothesis": "growing",
+          "count": 1
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "the splinters",
+          "count": 1
+        },
+        {
+          "reference": "byron ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं",
+          "hypothesis": "fire koochkar egentia shao saal se purane saman ko antik ketor parvashit karthi hai",
+          "count": 1
+        },
+        {
+          "reference": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है",
+          "hypothesis": "television reporter may plants in ikan ne vala safei duma dikaya gayar",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "है",
+          3
+        ],
+        [
+          "कुछ",
+          2
+        ],
+        [
+          "से",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "अणुओं",
+          1
+        ],
+        [
+          "में",
+          1
+        ],
+        [
+          "अस्थिर",
+          1
+        ],
+        [
+          "केंद्रक",
+          1
+        ],
+        [
+          "होता",
+          1
+        ],
+        [
+          "जिसका",
+          1
+        ],
+        [
+          "मतलब",
+          1
+        ],
+        [
+          "यह",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "a",
+          1
+        ]
+      ]
+    },
+    "duration/5-15s": {
+      "utterances": 1,
+      "audio_seconds": 11.11,
+      "wer": 1.0,
+      "cer": 0.8607594936708861,
+      "substitutions": 12,
+      "deletions": 15,
+      "insertions": 0,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 2.006340199994156,
+      "p95_seconds": 2.006340199994156,
+      "rtf": 0.1805886768671608,
+      "top_substitutions": [
+        {
+          "reference": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है",
+          "hypothesis": "television reporter may plants in ikan ne vala safei duma dikaya gayar",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "the",
+          2
+        ],
+        [
+          "cabbage",
+          1
+        ],
+        [
+          "juice",
+          1
+        ],
+        [
+          "changes",
+          1
+        ],
+        [
+          "color",
+          1
+        ],
+        [
+          "depending",
+          1
+        ],
+        [
+          "on",
+          1
+        ],
+        [
+          "how",
+          1
+        ],
+        [
+          "acidic",
+          1
+        ],
+        [
+          "or",
+          1
+        ],
+        [
+          "basic",
+          1
+        ],
+        [
+          "alkaline",
+          1
+        ]
+      ],
+      "top_insertions": []
+    },
+    "language/bn": {
+      "utterances": 4,
+      "audio_seconds": 89.08,
+      "wer": 0.6529411764705882,
+      "cer": 0.5662650602409639,
+      "substitutions": 68,
+      "deletions": 42,
+      "insertions": 1,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 6.802670599994599,
+      "p95_seconds": 9.928265334990282,
+      "rtf": 0.2758815053882927,
+      "top_substitutions": [
+        {
+          "reference": "year জার্মানির অনেক বেক করা খাবারগুলিতে বাদাম হ্যাজনেলট এবং অন্যান্য বাদামের উপাদান পাওয়া যায় পছন্দের কেকগুলি প্রায়শই একটি কাপ ভরা কফির",
+          "hypothesis": "years jarmani on a big karakabad bullete badaam hazneelt evoong onnan badaam upadam phajaai 室業界 醫院 醫 室業界 醫院 醫院 醫",
+          "count": 1
+        },
+        {
+          "reference": "একজন শুধুমাত্র আশ্চর্য",
+          "hypothesis": "all now is",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "s safe",
+          "count": 1
+        },
+        {
+          "reference": "to",
+          "hypothesis": "in",
+          "count": 1
+        },
+        {
+          "reference": "the",
+          "hypothesis": "a",
+          "count": 1
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "sinatra",
+          "count": 1
+        },
+        {
+          "reference": "glowing",
+          "hypothesis": "growing",
+          "count": 1
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "the splinters",
+          "count": 1
+        },
+        {
+          "reference": "byron হাইতিয়ান ইনস্টিটিউট ফর জাস্টিস অ্যান্ড ডেমোক্রেসি এর স্বতন্ত্র সমীক্ষাতে উল্লেখ করা হয়েছে যে নেপালি জাতিসংঘের শান্তিরক্ষা বাহিনী",
+          "hypothesis": "biden hitian institute for justice and democracy el shhatan trushamikate ullekara hwesej nepalese jatishonger shantiraka bahini ojantei hititei",
+          "count": 1
+        },
+        {
+          "reference": "দুটি পয়েন্টের মাঝে দুজন ড্রাইভার এবং তাদের যানের মধ্যে যে চলন ও কথাবার্তা চলে সেই বিদ্যাকেই ট্রাফিক ফ্লো",
+          "hypothesis": "2 2mm 2 5mm driver ebong kader janeer mod jjolone oh kothavattra chale shay biddake traffic flow ball",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "এই",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "সাথে",
+          1
+        ],
+        [
+          "ভাল",
+          1
+        ],
+        [
+          "মানায়",
+          1
+        ],
+        [
+          "হতে",
+          1
+        ],
+        [
+          "পারে",
+          1
+        ],
+        [
+          "ভেবে",
+          1
+        ],
+        [
+          "যে",
+          1
+        ],
+        [
+          "যখন",
+          1
+        ],
+        [
+          "নতুন",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "world",
+          1
+        ]
+      ]
+    },
+    "code_switch/Bengali–English": {
+      "utterances": 4,
+      "audio_seconds": 89.08,
+      "wer": 0.6529411764705882,
+      "cer": 0.5662650602409639,
+      "substitutions": 68,
+      "deletions": 42,
+      "insertions": 1,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 6.802670599994599,
+      "p95_seconds": 9.928265334990282,
+      "rtf": 0.2758815053882927,
+      "top_substitutions": [
+        {
+          "reference": "year জার্মানির অনেক বেক করা খাবারগুলিতে বাদাম হ্যাজনেলট এবং অন্যান্য বাদামের উপাদান পাওয়া যায় পছন্দের কেকগুলি প্রায়শই একটি কাপ ভরা কফির",
+          "hypothesis": "years jarmani on a big karakabad bullete badaam hazneelt evoong onnan badaam upadam phajaai 室業界 醫院 醫 室業界 醫院 醫院 醫",
+          "count": 1
+        },
+        {
+          "reference": "একজন শুধুমাত্র আশ্চর্য",
+          "hypothesis": "all now is",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "s safe",
+          "count": 1
+        },
+        {
+          "reference": "to",
+          "hypothesis": "in",
+          "count": 1
+        },
+        {
+          "reference": "the",
+          "hypothesis": "a",
+          "count": 1
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "sinatra",
+          "count": 1
+        },
+        {
+          "reference": "glowing",
+          "hypothesis": "growing",
+          "count": 1
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "the splinters",
+          "count": 1
+        },
+        {
+          "reference": "byron হাইতিয়ান ইনস্টিটিউট ফর জাস্টিস অ্যান্ড ডেমোক্রেসি এর স্বতন্ত্র সমীক্ষাতে উল্লেখ করা হয়েছে যে নেপালি জাতিসংঘের শান্তিরক্ষা বাহিনী",
+          "hypothesis": "biden hitian institute for justice and democracy el shhatan trushamikate ullekara hwesej nepalese jatishonger shantiraka bahini ojantei hititei",
+          "count": 1
+        },
+        {
+          "reference": "দুটি পয়েন্টের মাঝে দুজন ড্রাইভার এবং তাদের যানের মধ্যে যে চলন ও কথাবার্তা চলে সেই বিদ্যাকেই ট্রাফিক ফ্লো",
+          "hypothesis": "2 2mm 2 5mm driver ebong kader janeer mod jjolone oh kothavattra chale shay biddake traffic flow ball",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "এই",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "সাথে",
+          1
+        ],
+        [
+          "ভাল",
+          1
+        ],
+        [
+          "মানায়",
+          1
+        ],
+        [
+          "হতে",
+          1
+        ],
+        [
+          "পারে",
+          1
+        ],
+        [
+          "ভেবে",
+          1
+        ],
+        [
+          "যে",
+          1
+        ],
+        [
+          "যখন",
+          1
+        ],
+        [
+          "নতুন",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "world",
+          1
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "fleurs-controlled-hi-01",
+      "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year. कुछ अणुओं में अस्थिर केंद्रक होता है, जिसका मतलब यह है कि उनमें थोड़े या बिना किसी झटके से टूटने की प्रवृत्ति होती है,",
+      "hypothesis": "however due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 19.93,
+      "condition": "constructed between-utterance switch",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hindi–English",
+      "elapsed_s": 1.0024604999925941
+    },
+    {
+      "id": "fleurs-controlled-hi-02",
+      "reference": "ग्रीनलैंड को बहुत कम जगह बसाया गया था. नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था, और आगे पश्चिम की यात्रा करते समय, ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया गया. All nouns, alongside the word Sie for you, always begin with a capital letter, even in the middle of a sentence.",
+      "hypothesis": "Greenland was very close when he was 20 years old, and he said that he has come out of the area for ice-lens. And he was also able to get back to Greenland as well. All the hours alongside the world say for you always begin with a capital weather, even in the middle of a sentence.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 22.81,
+      "condition": "constructed between-utterance switch",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hindi–English",
+      "elapsed_s": 1.0339872000040486
+    },
+    {
+      "id": "fleurs-controlled-hi-03",
+      "reference": "To the north and within easy reach is the romantic and fascinating town of Sintra and which was made famous to foreigners after a glowing account of its splendours recorded by Lord Byron. ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं. कुछ कर एजेंसियाँ 100 साल से पुराने सामान को एंटीक के तौर पर परिभाषित करती हैं.",
+      "hypothesis": "So the North and within easy reach is a romantic and fascinating town of Sinatra and which was made famous to foreigners after a growing account of the splinters recorded by a Lord fire. Koochkar, Egentia, Shao Saal se Purane Saman ko, Antik Ketor Parvashit karthi hai.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 26.71,
+      "condition": "constructed between-utterance switch",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hindi–English",
+      "elapsed_s": 1.7117453000100795
+    },
+    {
+      "id": "fleurs-controlled-hi-04",
+      "reference": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है। The cabbage juice changes color depending on how acidic or basic (alkaline) the chemical is.",
+      "hypothesis": "Television reporter may plants in ikan ne vala safei duma dikaya gayar",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 11.11,
+      "condition": "constructed between-utterance switch",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hindi–English",
+      "elapsed_s": 2.006340199994156
+    },
+    {
+      "id": "fleurs-controlled-bn-01",
+      "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year. জার্মানির অনেক বেক করা খাবারগুলিতে বাদাম, হ্যাজনেলট এবং অন্যান্য বাদামের উপাদান পাওয়া যায়। পছন্দের কেকগুলি প্রায়শই একটি কাপ ভরা কফির সাথে ভাল মানায়।",
+      "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25-30 years. Jarmani on a big karakabad bullete, Badaam, Hazneelt, Evoong, Onnan, Badaam, Upadam, Phajaai. 室業界, 醫院, 醫。 室業界, 醫院, 醫院, 醫。",
+      "language": "bn",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 27.01,
+      "condition": "constructed between-utterance switch",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Bengali–English",
+      "elapsed_s": 10.146131799992872
+    },
+    {
+      "id": "fleurs-controlled-bn-02",
+      "reference": "একজন শুধুমাত্র আশ্চর্য হতে পারে এই ভেবে যে যখন নতুন কিছু আসে তখন কী-বোর্ড কীরকম হবে। All nouns, alongside the word Sie for you, always begin with a capital letter, even in the middle of a sentence.",
+      "hypothesis": "All now is alongside the world's safe for you, always begin with a capital letter, even in the middle of a sentence.",
+      "language": "bn",
+      "detected_language": "en",
+      "lid_applicable": true,
+      "duration": 19.45,
+      "condition": "constructed between-utterance switch",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Bengali–English",
+      "elapsed_s": 0.8240515000070445
+    },
+    {
+      "id": "fleurs-controlled-bn-03",
+      "reference": "To the north and within easy reach is the romantic and fascinating town of Sintra and which was made famous to foreigners after a glowing account of its splendours recorded by Lord Byron. হাইতিয়ান ইনস্টিটিউট ফর জাস্টিস অ্যান্ড ডেমোক্রেসি এর স্বতন্ত্র সমীক্ষাতে উল্লেখ করা হয়েছে যে নেপালি জাতিসংঘের শান্তিরক্ষা বাহিনী অজান্তেই হাইতিতে এই রোগটি নিয়ে এসেছিল।",
+      "hypothesis": "In the north and within easy reach is a romantic and fascinating town of Sinatra and which was made famous. To foreigners after a growing account of the splinters recorded by Lord Biden. HiTian Institute for Justice and Democracy, El Shhatan Trushamikate, Ullekara Hwesej, Nepalese Jatishonger Shantiraka Bahini, Ojantei, HiTitei.",
+      "language": "bn",
+      "detected_language": "bn",
+      "lid_applicable": true,
+      "duration": 26.29,
+      "condition": "constructed between-utterance switch",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Bengali–English",
+      "elapsed_s": 8.69368869997561
+    },
+    {
+      "id": "fleurs-controlled-bn-04",
+      "reference": "দুটি পয়েন্টের মাঝে দুজন ড্রাইভার এবং তাদের যানের মধ্যে যে চলন ও কথাবার্তা চলে সেই বিদ্যাকেই ট্রাফিক ফ্লো বলে। The cabbage juice changes color depending on how acidic or basic (alkaline) the chemical is.",
+      "hypothesis": "2.2mm 2.5mm driver ebong kader janeer mod jjolone oh kothavattra chale shay biddake traffic flow ball",
+      "language": "bn",
+      "detected_language": "bn",
+      "lid_applicable": true,
+      "duration": 16.33,
+      "condition": "constructed between-utterance switch",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Bengali–English",
+      "elapsed_s": 4.911652500013588
+    }
+  ]
+}

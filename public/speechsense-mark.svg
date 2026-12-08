@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">SpeechSense audio waveform</title>
+  <rect x="1" y="1" width="62" height="62" rx="18" fill="#1d1d24" stroke="#34343e" stroke-width="2"/>
+  <g stroke-width="5.5" stroke-linecap="round" transform="rotate(-15 32 32)">
+    <path d="M18 27v10" stroke="#ff876b"/>
+    <path d="M27 20v24" stroke="#ffc77f"/>
+    <path d="M36 17v30" stroke="#dcfa91"/>
+    <path d="M45 24v16" stroke="#ab9af7"/>
+  </g>
+</svg>

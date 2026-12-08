@@ -1,0 +1,528 @@
+{
+  "model": "mydubber-org/m2m100-418M-ct2-int8",
+  "revision": "71ff251591f41fa743595db5577a144460d77296",
+  "input": "ASR hypotheses",
+  "directions": {
+    "en-hi": {
+      "bleu": 20.908287925299256,
+      "chrf": 40.7439527461166,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:intl|smooth:exp|version:2.5.1",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+      "examples": [
+        {
+          "id": "fleurs-en-test-1003119935936341070",
+          "source": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year.",
+          "source_language": "en",
+          "target": "hi",
+          "reference": "हालाँकि धीमे कम्युनिकेशन चैनल की वजह से पश्चिम का रहन-सहन 25-30 साल पीछे जा सकता है.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "hypothesis": "हालांकि, धीमी संचार चैनलों के कारण, पश्चिम में शैलियों 25 से 30 साल पीछे रह सकते हैं।"
+        },
+        {
+          "id": "fleurs-en-test-10052240106321793346",
+          "source": "All nouns, alongside the word Sie for you, always begin with a capital letter, even in the middle of a sentence.",
+          "source_language": "en",
+          "target": "hi",
+          "reference": "साई के साथ-साथ सभी संज्ञा शब्द हमेशा अंग्रेज़ी के बड़े अक्षर से ही शुरू होते हैं, भले ही वे वाक्य के बीच में ही क्यों न हों.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "All now is alongside the world's safe for you, always begin with a capital letter, even in the middle of a sentence.",
+          "hypothesis": "अब सब कुछ आपके लिए दुनिया के सुरक्षित के साथ है, हमेशा एक प्रमुख पत्र के साथ शुरू होता है, यहां तक कि एक वाक्यांश के बीच में भी।"
+        },
+        {
+          "id": "fleurs-en-test-10197164397713068203",
+          "source": "The cabbage juice changes color depending on how acidic or basic (alkaline) the chemical is.",
+          "source_language": "en",
+          "target": "hi",
+          "reference": "गोभी का जूस अम्लीय या आधारभूत (क्षारीय) रसायन के आधार पर रंग बदलता है.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "The cabbage juice changes color depending on how acidic, basic alkaline the chemical is.",
+          "hypothesis": "कबूतर का रस रंग बदलता है इस बात पर निर्भर करता है कि कितना अम्लीय, बुनियादी अल्कोहल है कि रासायनिक है।"
+        },
+        {
+          "id": "fleurs-en-test-10233995782544396174",
+          "source": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+          "source_language": "en",
+          "target": "hi",
+          "reference": "उनके पंख और उड़ने की वजह से कई लोग उनको डायनासोर नहीं मानते.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Many people don't think about them as senators because they have feathers and can fly.",
+          "hypothesis": "बहुत से लोग उन्हें सीनेटरों के रूप में नहीं सोचते हैं क्योंकि उनके पास पंख हैं और उड़ सकते हैं।"
+        },
+        {
+          "id": "fleurs-en-test-10235738076911595987",
+          "source": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+          "source_language": "en",
+          "target": "hi",
+          "reference": "अस्पताल ने संक्रमण नियंत्रण के लिए नियमों का पालन किया है, इन नियमों में दूसरों के संभावित संक्रमण को रोकने के लिए रोगी को दूसरों से अलग करना शामिल है।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+          "hypothesis": "अस्पताल ने संक्रमण नियंत्रण के लिए प्रोटोकॉल का पालन किया है, जिसमें संभावित संक्रमण को रोकने के लिए रोगी को दूसरों से अलग करना शामिल है।"
+        },
+        {
+          "id": "fleurs-en-test-10323357556845456822",
+          "source": "The Northern Marianas emergency management office said that there were no damages reported in the nation.",
+          "source_language": "en",
+          "target": "hi",
+          "reference": "उत्तरी मैरिएनस इमरजेंसी प्रबंधन कार्यलय की ओर से कहा गया कि राष्ट्र में नुकसान की कोई सूचना प्राप्त नहीं हुई थी.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "The Northern Marianna's emergency management office said that there were no damages reported in the nation.",
+          "hypothesis": "उत्तरी मारियाना के आपातकालीन प्रबंधन कार्यालय ने कहा कि देश में कोई नुकसान नहीं हुआ।"
+        },
+        {
+          "id": "fleurs-en-test-10335587906469246566",
+          "source": "Twentieth century research has shown that there are two pools of genetic variation: hidden and expressed.",
+          "source_language": "en",
+          "target": "hi",
+          "reference": "बीसवीं सदी के शोध से पता चला है कि आनुवंशिक भिन्नता के दो पूल हैं: छुपा हुआ और अभिव्यक्त.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "20th century research has shown that there are two pools of genetic variation hidden and expressed.",
+          "hypothesis": "20 वीं शताब्दी के शोध से पता चलता है कि जीन विविधता के दो ध्रुव छिपे हुए और व्यक्त किए गए हैं।"
+        }
+      ]
+    },
+    "en-bn": {
+      "bleu": 5.067517312242457,
+      "chrf": 42.22900061008749,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:intl|smooth:exp|version:2.5.1",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+      "examples": [
+        {
+          "id": "fleurs-en-test-1003119935936341070",
+          "source": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year.",
+          "source_language": "en",
+          "target": "bn",
+          "reference": "তবে, যোগাযোগের চ্যানেলগুলির মন্থরতার কারণে, পশ্চিমে রীতিগুলি ২৫ থেকে ৩০ বছর পিছিয়ে পড়তে পারে।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "hypothesis": "তবে, দ্রুত যোগাযোগ চ্যানেলগুলির কারণে, পশ্চিমের স্টাইলগুলি ২৫ থেকে ৩০ বছর পরে থাকতে পারে।"
+        },
+        {
+          "id": "fleurs-en-test-10052240106321793346",
+          "source": "All nouns, alongside the word Sie for you, always begin with a capital letter, even in the middle of a sentence.",
+          "source_language": "en",
+          "target": "bn",
+          "reference": "বিশেষ্য শব্দগুলির মতো 'সি' (তুমি) শব্দটিও সবসময় বড় হাতের অক্ষর দিয়ে শুরু হয়, এমনকি বাক্যের মাঝেও।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "All now is alongside the world's safe for you, always begin with a capital letter, even in the middle of a sentence.",
+          "hypothesis": "এখন সবকিছু তোমাদের জন্য বিশ্বের নিরাপত্তা পাশে আছে, সবসময় একটি মূল চিঠি থেকে শুরু করে, এমনকি একটি শব্দের মধ্যেই।"
+        },
+        {
+          "id": "fleurs-en-test-10167324587744183095",
+          "source": "To the north and within easy reach is the romantic and fascinating town of Sintra and which was made famous to foreigners after a glowing account of its splendours recorded by Lord Byron.",
+          "source_language": "en",
+          "target": "bn",
+          "reference": "উত্তরের কাছে এবং সহজে পৌঁছানো যায় এমন প্রেমময় ও আকর্ষণীয় সিন্ত্রার শহর এবং যখন এর জাঁকজমকের উজ্জ্বল বিবরণ লর্ড বাইরনের বিবৃতি দ্বারা বিদেশীদের কাছে এটি প্রসিদ্ধ করেছিল।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "To the north and with an easy reach as a romantic and fascinating town of Sintra and which was made famous, to foreigners after a glowing account of its splendor is recorded by Lord Byron.",
+          "hypothesis": "উত্তর এবং একটি রোমান্টিক এবং আকর্ষণীয় শহর হিসাবে সহজে পৌঁছানোর সাথে সিন্ট্রা এবং যা জনপ্রিয় হয়েছিল, বিদেশীদের জন্য তার সুখের একটি বিখ্যাত গল্পের পরে লর্ড বাইরন দ্বারা রেকর্ড করা হয়।"
+        },
+        {
+          "id": "fleurs-en-test-10197164397713068203",
+          "source": "The cabbage juice changes color depending on how acidic or basic (alkaline) the chemical is.",
+          "source_language": "en",
+          "target": "bn",
+          "reference": "বাঁধাকপির রস আম্লিক বা ক্ষারীয় (ক্ষারধর্মী) রাসায়নিকের উপর নির্ভর করে রঙ পরিবর্তন করে।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "The cabbage juice changes color depending on how acidic, basic alkaline the chemical is.",
+          "hypothesis": "কাবা জুলের রঙ পরিবর্তন নির্ভর করে কত অ্যাসিড, ভিত্তিক অ্যালকিন কিমিক্যাল কত।"
+        },
+        {
+          "id": "fleurs-en-test-10233995782544396174",
+          "source": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+          "source_language": "en",
+          "target": "bn",
+          "reference": "অনেক মানুষ তাদের ডাইনোসর হিসাবে মনে করে না কারন তাদের পাখা আছে এবং উড়তে পারে।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Many people don't think about them as senators because they have feathers and can fly.",
+          "hypothesis": "অনেক মানুষ তাদেরকে সেনেটর হিসাবে মনে করেন না, কারণ তাদের পাথর আছে এবং তারা ফ্লাইট করতে পারে।"
+        },
+        {
+          "id": "fleurs-en-test-10235738076911595987",
+          "source": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+          "source_language": "en",
+          "target": "bn",
+          "reference": "অন্যদের সম্ভাব্য সংক্রমণ রোধে অন্যদের থেকে রোগীকে আলাদা করে রাখাসহ হাসপাতালটি সংক্রমণ নিয়ন্ত্রণের রীতিনীতি অনুসরণ করেছে।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+          "hypothesis": "হাসপাতালে সংক্রমণ নিয়ন্ত্রণের জন্য প্রোটোকল অনুসরণ করা হয়েছে, অন্যদের সম্ভাব্য সংক্রমণ প্রেরণ করার জন্য রোগীকে অন্যদের থেকে আলাদা করা হয়।"
+        },
+        {
+          "id": "fleurs-en-test-10323357556845456822",
+          "source": "The Northern Marianas emergency management office said that there were no damages reported in the nation.",
+          "source_language": "en",
+          "target": "bn",
+          "reference": "উত্তর মেরিয়ানা জরুরী ব্যবস্থাপনার অফিস বলেছে যে জনগণের কোন ক্ষয়ক্ষতির খবর পাওয়া যায়নি।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "The Northern Marianna's emergency management office said that there were no damages reported in the nation.",
+          "hypothesis": "উত্তর মারিয়ানানার পরিস্থিতি ব্যবস্থাপনা অফিস জানিয়েছে, দেশে কোন ক্ষতি খবর দেওয়া হয়নি।"
+        },
+        {
+          "id": "fleurs-en-test-10335587906469246566",
+          "source": "Twentieth century research has shown that there are two pools of genetic variation: hidden and expressed.",
+          "source_language": "en",
+          "target": "bn",
+          "reference": "বিংশ শতাব্দীতে যে গবেষণা হয়েছিল সেখানে দেখা গেছে যে জিনগত প্রকরণের দুটি দিক রয়েছে :লুকানো দিক এবং প্রকাশিত দিক।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "20th century research has shown that there are two pools of genetic variation hidden and expressed.",
+          "hypothesis": "২০ শতাব্দীর গবেষণাটি দেখিয়েছে যে জেনেটিক পরিবর্তনের দুটি পয়েন্ট छिपी এবং প্রকাশ করা হয়।"
+        }
+      ]
+    },
+    "hi-en": {
+      "bleu": 0.601053488556997,
+      "chrf": 16.672052157009627,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:intl|smooth:exp|version:2.5.1",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+      "examples": [
+        {
+          "id": "fleurs-hi-test-10011266027513218401",
+          "source": "कुछ अणुओं में अस्थिर केंद्रक होता है, जिसका मतलब यह है कि उनमें थोड़े या बिना किसी झटके से टूटने की प्रवृत्ति होती है,",
+          "source_language": "hi",
+          "target": "en",
+          "reference": "Some atoms have unstable nuclei which means that they tend to break apart with little or no nudging.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Kochi Arangu mein Arster kendra kota, jiska matla bhiaha ki unme thode, yab bhi nah kizi jisht kese tutni kiva tihoti hai.",
+          "hypothesis": "Kochi Arangu mein Arster kendra kota, jiska matla bhiaha ki unme thode, yab bhi nah kizi jisht kese tutni kiva tihoti hai."
+        },
+        {
+          "id": "fleurs-hi-test-10014385262415025488",
+          "source": "ग्रीनलैंड को बहुत कम जगह बसाया गया था. नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था, और आगे पश्चिम की यात्रा करते समय, ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया गया.",
+          "source_language": "hi",
+          "target": "en",
+          "reference": "Greenland was settled sparsely. In the Norse sagas they say that Erik the Red was exiled from Iceland for murder, and when travelling further west, found Greenland and named it Greenland.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Greenland was very close when he was 20 years old, and he said that he has come to the age of 1, and he has come to the age of 1, and he has come to the age of 1, and he has come to the age of 3,",
+          "hypothesis": "Greenland was very close when he was 20 years old, and he said he has come to the age of 1, and he has come to the age of 1, and he has come to the age of 1, and he has come to the age of 3,"
+        },
+        {
+          "id": "fleurs-hi-test-10015817292782645020",
+          "source": "ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं. कुछ कर एजेंसियाँ 100 साल से पुराने सामान को एंटीक के तौर पर परिभाषित करती हैं.",
+          "source_language": "hi",
+          "target": "en",
+          "reference": "There is no universal definition for which manufactured items are antiques. Some tax agencies define goods older than 100 years as antiques.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "IZKOI OSPIC Parivarshan is not parivarshan. In which Nehri Mit Saman and Pikhote is a few kar-ejan Shia, Shav Salsapurani Saman, and Pik Ketor Parivarshan is a parivarshan.",
+          "hypothesis": "In which Nehri Mit Saman and Pikhote is a few kar-ejan Shia, Shav Salsapurani Saman, and Pik Ketor Parivarshan is a parivarshan."
+        },
+        {
+          "id": "fleurs-hi-test-10027305580492162464",
+          "source": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है।",
+          "source_language": "hi",
+          "target": "en",
+          "reference": "Television reports show white smoke coming from the plant.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Television report on my plants in ikan ne vala safei duma dikaya aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga",
+          "hypothesis": "Issue: Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue Issue"
+        },
+        {
+          "id": "fleurs-hi-test-10069289676238419279",
+          "source": "इंटरनेट पर यह खोज 'शत्रुतापूर्ण पर्यावरण पाठ्यक्रम' के लिए अक्सर आपको एक स्थानीय कंपनी का पता प्रदान करेगी।",
+          "source_language": "hi",
+          "target": "en",
+          "reference": "A search of the Internet for 'Hostile environment course' will probably provide the address of a local company.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "internet par jek hoj sattruta pur par yawaran par kram ke liye axar aap ko 1. Isthan Kampani Kapata Pradhan Karegi",
+          "hypothesis": "internet par jek hoj sattruta pur par yawaran par kram ke liye axar aap ko 1. Isthan Kampani Kapata Pradhan Karegi"
+        },
+        {
+          "id": "fleurs-hi-test-10107687492910459268",
+          "source": "अपनी सरकार के अलावा आप अन्य देशों की सरकारों की सलाह ले सकते हैं. हालाँकि, उनकी सलाह उनके नागरिकों को ध्यान में रखकर दी जाती हैं.",
+          "source_language": "hi",
+          "target": "en",
+          "reference": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "apni sarkar keelaba apni deshuti sarkarun ki sala ne satthe hai halaki un ki sala un ki nadri ko ko dihan me rakkal dijati hai",
+          "hypothesis": "apni sarkar keelaba apni deshuti sarkarun ki sala ne satthe hai halaki un ki sala un ki nadri ko ko dihan me rakkal dijati hai"
+        },
+        {
+          "id": "fleurs-hi-test-10128382631186456345",
+          "source": "प्राचीनकाल से ही लोग सोने, चाँदी, और तांबे जैसे रासायनिक तत्वों के बारे में ही जानकारी रखते हैं, क्योंकि इन्हें प्रकृति में मूल स्वरूप में ढूँढा जा सकता है और इन्हें प्राथमिक उपकरणों के ज़रिए ढूँढना अपेक्षाकृत आसान है.",
+          "source_language": "hi",
+          "target": "en",
+          "reference": "People have known about basic chemical elements such as gold, silver, and copper from antiquity, as these can all be discovered in nature in native form and are relatively simple to mine with primitive tools.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Prachin kaal sehi Lok soni chadhi and tambej asir asayani tattpoga baareme hi jann kaadhi rep te hai because he ne prakriti me mul svarip me duna chasat thay hai and he ne praat me kupkarunokhe zardhi hai dunna a peksha krith asan hai",
+          "hypothesis": "Prachin kaal sehi Lok soni chadhi and tambej asir asayani tattpoga baareme hi jann kaadhi rep te hai because he ne prakriti me mul svarip me duna chasat thay hai and he ne praat me kupkarunokhe zardhi hai dunna a peksha krith asan hai"
+        },
+        {
+          "id": "fleurs-hi-test-10135688561274120767",
+          "source": "इसे केमिकल का pH कहा जाता है. आप लाल गोभी के जूस का इस्तेमाल करके एक संकेतक बना सकते हैं.",
+          "source_language": "hi",
+          "target": "en",
+          "reference": "This is called a chemical's pH. You can make an indicator using red cabbage juice.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "اسa chemical ka pH ka haja ta hai, you lal gobi keju s ko smal ka hai ka 1 son ka tak bana satthe hai.",
+          "hypothesis": "Asa chemical ka pH ka haja ta hai, you lal gobi keju s ko smal ka hai ka 1 son ka tak bana satthe hai."
+        }
+      ]
+    },
+    "hi-bn": {
+      "bleu": 0.3623226362716971,
+      "chrf": 5.519604655606218,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:intl|smooth:exp|version:2.5.1",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+      "examples": [
+        {
+          "id": "fleurs-hi-test-10011266027513218401",
+          "source": "कुछ अणुओं में अस्थिर केंद्रक होता है, जिसका मतलब यह है कि उनमें थोड़े या बिना किसी झटके से टूटने की प्रवृत्ति होती है,",
+          "source_language": "hi",
+          "target": "bn",
+          "reference": "কিছু কিছু পরমাণুতে অস্থির নিউক্লিয়াস থাকে যার মানে হলো সেগুলো মৃদু আঘাতে বা কোন আঘাত ছাড়াই ভেঙে যায়।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Kochi Arangu mein Arster kendra kota, jiska matla bhiaha ki unme thode, yab bhi nah kizi jisht kese tutni kiva tihoti hai.",
+          "hypothesis": "Kochi Arangu mein Arster kendra kota, jiska matla bhiaha ki unme thode, yab bhi nah kizi jisht kese tutni kiva tihoti hai।"
+        },
+        {
+          "id": "fleurs-hi-test-10014385262415025488",
+          "source": "ग्रीनलैंड को बहुत कम जगह बसाया गया था. नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था, और आगे पश्चिम की यात्रा करते समय, ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया गया.",
+          "source_language": "hi",
+          "target": "bn",
+          "reference": "গ্রিনল্যান্ডে খাপছাড়া ভাবে বসতি স্থাপিত হয়েছিল। নর্স  বীরকাহিনিগুলি অনুযায়ী, এরিক দ্য রেড হত্যার অপরাধে আইসল্যান্ড থেকে নির্বাসিত হয়েছিল, এবং আরও পশ্চিমে যেতে যেতেই গ্রিনল্যান্ড খুঁজে পেয়েছিলেন এবং সেই ভূখণ্ডের নামকরণ করেছিলেন গ্রিনল্যান্ড।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Greenland was very close when he was 20 years old, and he said that he has come to the age of 1, and he has come to the age of 1, and he has come to the age of 1, and he has come to the age of 3,",
+          "hypothesis": "গ্রীনল্যান্ড খুব কাছাকাছি ছিল, যখন তিনি ২০ বছর বয়সী ছিলেন, এবং তিনি বলেন, তিনি ১ বছর বয়সে এসেছেন এবং তিনি ১ বছর বয়সে এসেছেন এবং তিনি ১ বছর বয়সে এসেছেন এবং তিনি ৩ বছর বয়সে এসেছেন।"
+        },
+        {
+          "id": "fleurs-hi-test-10015817292782645020",
+          "source": "ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं. कुछ कर एजेंसियाँ 100 साल से पुराने सामान को एंटीक के तौर पर परिभाषित करती हैं.",
+          "source_language": "hi",
+          "target": "bn",
+          "reference": "উৎপাদিত জিনিসগুলি প্রাচীন কিনা তার কোন সার্বজনীন সংজ্ঞা নেই। কিছু ট্যাক্স অ্যাজেন্সি 100 বছরের বেশি পুরানো জিনিসগুলি  প্রাচীন বলে আখ্যা দিয়ে থাকে।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "IZKOI OSPIC Parivarshan is not parivarshan. In which Nehri Mit Saman and Pikhote is a few kar-ejan Shia, Shav Salsapurani Saman, and Pik Ketor Parivarshan is a parivarshan.",
+          "hypothesis": "IZKOI OSPIC Parivarshan is not parivarshan. In which Nehri Mit Saman and Pikhote is a few kar-ejan Shia, Shav Salsapurani Saman, and Pik Ketor Parivarshan is a parivarshan. যেখানে Nehri Mit Saman and Pikhote is a few kar-ejan Shia, Shav Salsapurani Saman, and Pik Ketor Parivarshan is a parivarshan."
+        },
+        {
+          "id": "fleurs-hi-test-10027305580492162464",
+          "source": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है।",
+          "source_language": "hi",
+          "target": "bn",
+          "reference": "টেলিভিশনের প্রতিবেদনগুলিতে উদ্ভিদ থেকে সাদা ধোঁয়া আসতে দেখা যায়।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Television report on my plants in ikan ne vala safei duma dikaya aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga",
+          "hypothesis": "আরেকটি টেলিভিশন রিপোর্টে আমার পণ্যগুলি মাছে নানা ভাল safei duma dikaya aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga aga"
+        },
+        {
+          "id": "fleurs-hi-test-10069289676238419279",
+          "source": "इंटरनेट पर यह खोज 'शत्रुतापूर्ण पर्यावरण पाठ्यक्रम' के लिए अक्सर आपको एक स्थानीय कंपनी का पता प्रदान करेगी।",
+          "source_language": "hi",
+          "target": "bn",
+          "reference": "'প্রতিকূল পরিবেশ কোর্স' এর জন্য ইন্টারনেট অনুসন্ধানে সম্ভবত কোনও স্থানীয় সংস্থার ঠিকানা দিবে।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "internet par jek hoj sattruta pur par yawaran par kram ke liye axar aap ko 1. Isthan Kampani Kapata Pradhan Karegi",
+          "hypothesis": "internet par jek hoj sattruta pur par yawaran par kram ke liye axar aap ko 1. ইস্তান Kampani Kapata Pradhan Karegi"
+        },
+        {
+          "id": "fleurs-hi-test-10107687492910459268",
+          "source": "अपनी सरकार के अलावा आप अन्य देशों की सरकारों की सलाह ले सकते हैं. हालाँकि, उनकी सलाह उनके नागरिकों को ध्यान में रखकर दी जाती हैं.",
+          "source_language": "hi",
+          "target": "bn",
+          "reference": "আপনি নিজস্ব দেশের সরকার ছাড়াও অন্য কোন দেশের সরকারের যুক্তি চাইতে পারেন, কিন্তু তাদের যুক্তি তাদের নাগরিকদের জন্য গঠন করা হয়েছে।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "apni sarkar keelaba apni deshuti sarkarun ki sala ne satthe hai halaki un ki sala un ki nadri ko ko dihan me rakkal dijati hai",
+          "hypothesis": "apni sarkar keelaba apni deshuti sarkarun ki sala ne satthe hai halaki un ki sala un ki nadri ko ko dihan me rakkal dijati hai"
+        },
+        {
+          "id": "fleurs-hi-test-10128382631186456345",
+          "source": "प्राचीनकाल से ही लोग सोने, चाँदी, और तांबे जैसे रासायनिक तत्वों के बारे में ही जानकारी रखते हैं, क्योंकि इन्हें प्रकृति में मूल स्वरूप में ढूँढा जा सकता है और इन्हें प्राथमिक उपकरणों के ज़रिए ढूँढना अपेक्षाकृत आसान है.",
+          "source_language": "hi",
+          "target": "bn",
+          "reference": "মানুষ প্রাচীনকাল থেকেই সোনা, রূপা, তামার মত বিভিন্ন মৌলিক রাসায়নিক উপাদানগুলির সাথে পরিচিত, কারণ, এগুলি আকরিক রূপে প্রকৃতি থেকেই পাওয়া যায় এবং প্রাচীন হাতিয়ারগুলির মূল উপাদান এই খনিজের সমতুল্য।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Prachin kaal sehi Lok soni chadhi and tambej asir asayani tattpoga baareme hi jann kaadhi rep te hai because he ne prakriti me mul svarip me duna chasat thay hai and he ne praat me kupkarunokhe zardhi hai dunna a peksha krith asan hai",
+          "hypothesis": "প্রচিন kaal sehi Lok soni chadhi and tambej asir asayani tattpoga baareme hi jann kaadhi rep te hai because he ne prakriti me mul svarip me duna chasat thay hai and he ne praat me kupkarunokhe zardhi hai dunna a peksha krith asan hai"
+        },
+        {
+          "id": "fleurs-hi-test-10135688561274120767",
+          "source": "इसे केमिकल का pH कहा जाता है. आप लाल गोभी के जूस का इस्तेमाल करके एक संकेतक बना सकते हैं.",
+          "source_language": "hi",
+          "target": "bn",
+          "reference": "এটিকে বলা হয় রাসায়নিকের পিএইচ। আপনি লাল বাঁধাকপি রস ব্যবহার করে একটি সূচক বানাতে পারেন।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "اسa chemical ka pH ka haja ta hai, you lal gobi keju s ko smal ka hai ka 1 son ka tak bana satthe hai.",
+          "hypothesis": "হা হা হা হা হা হা হা হা হা হা হা হা হা হা হা হা হা হা হা হা হা হা"
+        }
+      ]
+    },
+    "bn-en": {
+      "bleu": 2.2633202260380227,
+      "chrf": 21.301464780753207,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:intl|smooth:exp|version:2.5.1",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+      "examples": [
+        {
+          "id": "fleurs-bn-test-10012315972427481934",
+          "source": "জার্মানির অনেক বেক করা খাবারগুলিতে বাদাম, হ্যাজনেলট এবং অন্যান্য বাদামের উপাদান পাওয়া যায়। পছন্দের কেকগুলি প্রায়শই একটি কাপ ভরা কফির সাথে ভাল মানায়।",
+          "source_language": "bn",
+          "target": "en",
+          "reference": "Many German baked goods also feature almonds, hazelnuts, and other tree nuts. Popular cakes often pair particularly well with a cup of strong coffee.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Jarnmanil onek dekara khabar bulite badaam hazneelt ebong onnan badaam upadan phajai pochandil kiguli praisa ekki kabara kakhirshate badaam onai",
+          "hypothesis": "Jarnmanil onek dekara khabar bulite badaam hazneelt ebong onnan badaam upadan phajai pochandil kiguli praisa ekki kabara kakhirshate badaam onai"
+        },
+        {
+          "id": "fleurs-bn-test-10025278611427771211",
+          "source": "একজন শুধুমাত্র আশ্চর্য হতে পারে এই ভেবে যে যখন নতুন কিছু আসে তখন কী-বোর্ড কীরকম হবে।",
+          "source_language": "bn",
+          "target": "en",
+          "reference": "One can only wonder what the keyboard will become when something newer comes along.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Am John Shudmatro Ashchon Jokotepare A.M.H.H.Jokot Nothun Kisu Ashletokon Jubod Kiraokon Habai",
+          "hypothesis": "Am John Shudmatro Ashchon Jokotepare A.M.H.H.Jokot Nothun Kisu Ashletokon Jubod Kiraokon Habai"
+        },
+        {
+          "id": "fleurs-bn-test-10059008353469041076",
+          "source": "হাইতিয়ান ইনস্টিটিউট ফর জাস্টিস অ্যান্ড ডেমোক্রেসি এর স্বতন্ত্র সমীক্ষাতে উল্লেখ করা হয়েছে যে নেপালি জাতিসংঘের শান্তিরক্ষা বাহিনী অজান্তেই হাইতিতে এই রোগটি নিয়ে এসেছিল।",
+          "source_language": "bn",
+          "target": "en",
+          "reference": "The Haitian Institute for Justice and Democracy has referenced independent studies that suggest the Nepalese UN peacekeeping battalion unknowingly brought the disease to Haiti.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Hightian Institute for Justice and Democracy, El Shhatan Trushomi Kate, Ulle Karahe Seje, Nepalese Jatisonger Shantirak Kavahini, Ojantei, Hightite-Eirokti Nije Secillo.",
+          "hypothesis": "Hightian Institute for Justice and Democracy, El Shhatan Trushomi Kate, Ulle Karahe Seje, Nepalese Jatisonger Shantirak Kavahini, Ojantei, Hightite-Eirokti Nije Secillo."
+        },
+        {
+          "id": "fleurs-bn-test-10100521488104977460",
+          "source": "দুটি পয়েন্টের মাঝে দুজন ড্রাইভার এবং তাদের যানের মধ্যে যে চলন ও কথাবার্তা চলে সেই বিদ্যাকেই ট্রাফিক ফ্লো বলে।",
+          "source_language": "bn",
+          "target": "en",
+          "reference": "Traffic Flow is the study of the movement of individual drivers and vehicles between two points and the interactions they make with one another.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "2.2 mAh dual zone driver ebong kader janer modh jcholon oh kotha-batta jolly shi biddake traffic flow ball",
+          "hypothesis": "2.2 mAh dual zone driver ebong kader janer modh jcholon oh kotha-batta jolly shi biddake traffic flow ball"
+        },
+        {
+          "id": "fleurs-bn-test-10104859715102207297",
+          "source": "পুলিশ সুপার চন্দ্র শেখর সোলঙ্কি জানিয়েছিলেন, অভিযুক্তরা মুখ ঢাকা অবস্থায় আদালতে হাজির হয়েছিল।",
+          "source_language": "bn",
+          "target": "en",
+          "reference": "Police superintendent Chandra Shekhar Solanki said the accused appeared in court with covered faces.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Uli Super John Roshikar Shals's journey is still in the presence of the Uli Super John Roshikar Shals's journey. The journey is still in the presence of the Uli Super John Roshikar Shals's journey.",
+          "hypothesis": "Uli Super John Roshikar Shals' journey is still in the presence of the Uli Super John Roshikar Shals' journey. The journey is still in the presence of the Uli Super John Roshikar Shals' journey."
+        },
+        {
+          "id": "fleurs-bn-test-10112260419298134236",
+          "source": "জাপানের পারমানবিক সংস্থার সূত্রে জানা গিয়েছে, প্ল্যান্টটিতে তেজস্ক্রিয় সিজিয়াম এবং আয়োডিন চিহ্নিত করা হয়েছে।",
+          "source_language": "bn",
+          "target": "en",
+          "reference": "According to Japan's nuclear agency, radioactive caesium and iodine has been identified at the plant.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Japaner Paramanubi Changhosta Shukri Jana Giasi Plantite Tejo Shkidi Oshizi Am Ebon Ayodin Chini Tokora Hose",
+          "hypothesis": "Japanese Paramanubi Changhosta Shukri Jana Giasi Plantite Tejo Shkidi Oshizi Am Ebon Ayodin Chini Tokora Hose"
+        },
+        {
+          "id": "fleurs-bn-test-10113993134008827381",
+          "source": "বার্সেলোনার সরকারী ভাষা হলো কাতালান এবং স্প্যানিশ। প্রায় অর্ধেক জনগোষ্ঠী কাতালান ভাষায় কথা বলে থাকে, বহু সংখ্যক মানুষ এই ভাষা বোঝে এবং কার্যত সবাই স্প্যানিশ ভাষা জানে।",
+          "source_language": "bn",
+          "target": "en",
+          "reference": "Barcelona's official languages are Catalan and Spanish. About a half prefer to speak Catalan, a vast majority understands it, and virtually everyone knows Spanish.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Barcelona, Saur, Karim, Hasha, Holo, Katalan, Espanish On the other side of the city, Katalan, Hasha, Kosavali Bung Sankok, Manus, Eifasha, Bose Now, Karjo, Saur, Espanish",
+          "hypothesis": "Barcelona, Saur, Karim, Hasha, Holo, Katalan, Spanish On the other side of the city, Katalan, Hasha, Kosavali Bung Sankok, Manus, Eifasha, Bose Now, Karjo, Saur, Spanish"
+        },
+        {
+          "id": "fleurs-bn-test-10133515389098801664",
+          "source": "আনুষ্ঠানিকভাবে ফকল্যান্ডস এর মুদ্রা হল ফকল্যান্ড পাউন্ড (এফকেপি) যার মান 1 ব্রিটিশ পাউন্ড (জিবিপি) এর সমান।",
+          "source_language": "bn",
+          "target": "en",
+          "reference": "The official Falklands currency is the Falkland pound (FKP) whose value is set equivalent to that of one British pound (GBP).",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "ایامن ترجوه ایت ده پی کیزید ویون عمشتنشتلم اک مرحزیه فو کومه ایم ازون ترجوه ایم ازون ترجوه ایم ازون ترجوه ایم ازون ترجوه ایم ایم ایم ایم ازون يشون",
+          "hypothesis": "I am the one who gives righteousness to us, the one who gives righteousness to us, the one who gives righteousness to us, the one who gives righteousness to us."
+        }
+      ]
+    },
+    "bn-hi": {
+      "bleu": 0.5534753926458306,
+      "chrf": 7.9667511477577415,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:intl|smooth:exp|version:2.5.1",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+      "examples": [
+        {
+          "id": "fleurs-bn-test-10100521488104977460",
+          "source": "দুটি পয়েন্টের মাঝে দুজন ড্রাইভার এবং তাদের যানের মধ্যে যে চলন ও কথাবার্তা চলে সেই বিদ্যাকেই ট্রাফিক ফ্লো বলে।",
+          "source_language": "bn",
+          "target": "hi",
+          "reference": "यातायात बहाव दो बिंदुओं के बीच व्यक्तिगत चालकों और वाहनों की गतिविधि और एक दूसरे के साथ की जाने वाली पारस्परिक क्रिया का अध्ययन है।",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "2.2 mAh dual zone driver ebong kader janer modh jcholon oh kotha-batta jolly shi biddake traffic flow ball",
+          "hypothesis": "2.2 mAh डबल ज़ोन ड्राइवर ebong kader janer modh jcholon oh kotha-batta jolly shi biddake traffic flow ball"
+        },
+        {
+          "id": "fleurs-bn-test-10104859715102207297",
+          "source": "পুলিশ সুপার চন্দ্র শেখর সোলঙ্কি জানিয়েছিলেন, অভিযুক্তরা মুখ ঢাকা অবস্থায় আদালতে হাজির হয়েছিল।",
+          "source_language": "bn",
+          "target": "hi",
+          "reference": "पुलिस अधीक्षक चंद्र शेखर सोलंकी ने कहा कि आरोपी ढके हुए चेहरे के साथ अदालत में पेश हुए थे.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Uli Super John Roshikar Shals's journey is still in the presence of the Uli Super John Roshikar Shals's journey. The journey is still in the presence of the Uli Super John Roshikar Shals's journey.",
+          "hypothesis": "Uli Super John Roshikar Shals की यात्रा अभी भी Uli Super John Roshikar Shals की यात्रा की उपस्थिति में है. यात्रा अभी भी Uli Super John Roshikar Shals की यात्रा की उपस्थिति में है."
+        },
+        {
+          "id": "fleurs-bn-test-10112260419298134236",
+          "source": "জাপানের পারমানবিক সংস্থার সূত্রে জানা গিয়েছে, প্ল্যান্টটিতে তেজস্ক্রিয় সিজিয়াম এবং আয়োডিন চিহ্নিত করা হয়েছে।",
+          "source_language": "bn",
+          "target": "hi",
+          "reference": "जापान की परमाणु एजेंसी के अनुसार, प्लांट में रेडियोधर्मी सीज़ियम और आयोडीन की पहचान की गई है.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Japaner Paramanubi Changhosta Shukri Jana Giasi Plantite Tejo Shkidi Oshizi Am Ebon Ayodin Chini Tokora Hose",
+          "hypothesis": "जापानी Paramanubi Changhosta Shukri Jana Giasi Plantite Tejo Shkidi Oshizi Am Ebon Ayodin Chini Tokora Hose"
+        },
+        {
+          "id": "fleurs-bn-test-10113993134008827381",
+          "source": "বার্সেলোনার সরকারী ভাষা হলো কাতালান এবং স্প্যানিশ। প্রায় অর্ধেক জনগোষ্ঠী কাতালান ভাষায় কথা বলে থাকে, বহু সংখ্যক মানুষ এই ভাষা বোঝে এবং কার্যত সবাই স্প্যানিশ ভাষা জানে।",
+          "source_language": "bn",
+          "target": "hi",
+          "reference": "बार्सिलोना की आधिकारिक भाषाएँ कातलान और स्पेनिश हैं. लगभग आधे लोग कातलान बोलना पसंद करते हैं, एक बहुत बड़ी जनसंख्या में लोग इसे समझते हैं, और लगभग हर कोई स्पेनिश जानता है.",
+          "license": "CC-BY-4.0",
+          "source_dataset": "google/fleurs",
+          "input_text": "Barcelona, Saur, Karim, Hasha, Holo, Katalan, Espanish On the other side of the city, Katalan, Hasha, Kosavali Bung Sankok, Manus, Eifasha, Bose Now, Karjo, Saur, Espanish",
+          "hypothesis": "बार्सिलोना, Saur, Karim, Hasha, Holo, कैटलन, स्पेनिश शहर के दूसरी तरफ, कैटलन, Hasha, Kosavali Bung Sankok, Manus, Eifasha, Bose Now, Karjo, Saur, स्पेनिश"
+        }
+      ]
+    }
+  }
+}

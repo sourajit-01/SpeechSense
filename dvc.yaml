@@ -1,0 +1,47 @@
+stages:
+  acquire:
+    cmd: python -m ml.data.acquire --out data/fleurs --train 12 --validation 3 --test 8
+    deps:
+      - ml/data/acquire.py
+      - ml/data/manifest.py
+    outs:
+      - data/fleurs
+  baseline:
+    cmd: python -m ml.evaluation.benchmark data/fleurs/manifest.jsonl --out runs/baseline.json
+    deps:
+      - data/fleurs
+      - ml/evaluation/benchmark.py
+      - ml/inference/asr.py
+      - ml/preprocessing/audio.py
+      - ml/configs/models.py
+    metrics:
+      - runs/baseline.json:
+          cache: false
+  adapt:
+    cmd: python -m ml.training.train data/fleurs/manifest.jsonl --output runs/whisper --tracking-uri sqlite:///mlflow.db
+    deps:
+      - data/fleurs
+      - ml/training/train.py
+      - ml/preprocessing/audio.py
+      - ml/configs/models.py
+    outs:
+      - runs/whisper
+  compare:
+    cmd: python -m ml.evaluation.benchmark data/fleurs/manifest.jsonl --engine adapted --adapter runs/whisper/best --out runs/adapted.json
+    deps:
+      - data/fleurs
+      - runs/whisper
+      - ml/evaluation/benchmark.py
+      - ml/configs/models.py
+    metrics:
+      - runs/adapted.json:
+          cache: false
+  wav2vec:
+    cmd: python -m ml.evaluation.benchmark data/fleurs/manifest.jsonl --engine wav2vec --out runs/wav2vec.json
+    deps:
+      - data/fleurs
+      - ml/evaluation/benchmark.py
+      - ml/configs/models.py
+    metrics:
+      - runs/wav2vec.json:
+          cache: false

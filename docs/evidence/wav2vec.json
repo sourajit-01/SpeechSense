@@ -1,0 +1,568 @@
+{
+  "model": "facebook/wav2vec2-base-960h",
+  "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+  "engine": "wav2vec",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "threads": 4,
+  "model_load_seconds": 33.33758880000096,
+  "peak_process_rss_mib": 1594.3515625,
+  "peak_gpu_allocation_mib": null,
+  "manifest_sha256": "3fb573dcd5181f415e932d2bccf10ce93471c2d221f31da5f37b853382f4a5f8",
+  "metrics": {
+    "all": {
+      "utterances": 8,
+      "audio_seconds": 70.04,
+      "wer": 0.15384615384615385,
+      "cer": 0.06768558951965066,
+      "substitutions": 18,
+      "deletions": 1,
+      "insertions": 5,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 0.9641346499993233,
+      "p95_seconds": 1.1468454799862229,
+      "rtf": 0.10076643632178905,
+      "top_substitutions": [
+        {
+          "reference": "25",
+          "hypothesis": "five",
+          "count": 1
+        },
+        {
+          "reference": "30 year",
+          "hypothesis": "thirty years",
+          "count": 1
+        },
+        {
+          "reference": "all nouns",
+          "hypothesis": "hole nowis",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world saf",
+          "count": 1
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "centra",
+          "count": 1
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "thes splendores",
+          "count": 1
+        },
+        {
+          "reference": "juice changes",
+          "hypothesis": "change s",
+          "count": 1
+        },
+        {
+          "reference": "acidic",
+          "hypothesis": "aesthetic",
+          "count": 1
+        },
+        {
+          "reference": "dinosaurs",
+          "hypothesis": "sors",
+          "count": 1
+        },
+        {
+          "reference": "hospital",
+          "hypothesis": "hossitle",
+          "count": 1
+        },
+        {
+          "reference": "including",
+          "hypothesis": "cooling",
+          "count": 1
+        },
+        {
+          "reference": "marianas",
+          "hypothesis": "s",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "or",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "twenty",
+          1
+        ],
+        [
+          "trese",
+          1
+        ],
+        [
+          "diner",
+          1
+        ],
+        [
+          "in",
+          1
+        ],
+        [
+          "marianna",
+          1
+        ]
+      ]
+    },
+    "language/en": {
+      "utterances": 8,
+      "audio_seconds": 70.04,
+      "wer": 0.15384615384615385,
+      "cer": 0.06768558951965066,
+      "substitutions": 18,
+      "deletions": 1,
+      "insertions": 5,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 0.9641346499993233,
+      "p95_seconds": 1.1468454799862229,
+      "rtf": 0.10076643632178905,
+      "top_substitutions": [
+        {
+          "reference": "25",
+          "hypothesis": "five",
+          "count": 1
+        },
+        {
+          "reference": "30 year",
+          "hypothesis": "thirty years",
+          "count": 1
+        },
+        {
+          "reference": "all nouns",
+          "hypothesis": "hole nowis",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world saf",
+          "count": 1
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "centra",
+          "count": 1
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "thes splendores",
+          "count": 1
+        },
+        {
+          "reference": "juice changes",
+          "hypothesis": "change s",
+          "count": 1
+        },
+        {
+          "reference": "acidic",
+          "hypothesis": "aesthetic",
+          "count": 1
+        },
+        {
+          "reference": "dinosaurs",
+          "hypothesis": "sors",
+          "count": 1
+        },
+        {
+          "reference": "hospital",
+          "hypothesis": "hossitle",
+          "count": 1
+        },
+        {
+          "reference": "including",
+          "hypothesis": "cooling",
+          "count": 1
+        },
+        {
+          "reference": "marianas",
+          "hypothesis": "s",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "or",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "twenty",
+          1
+        ],
+        [
+          "trese",
+          1
+        ],
+        [
+          "diner",
+          1
+        ],
+        [
+          "in",
+          1
+        ],
+        [
+          "marianna",
+          1
+        ]
+      ]
+    },
+    "duration/5-15s": {
+      "utterances": 7,
+      "audio_seconds": 65.72,
+      "wer": 0.15714285714285714,
+      "cer": 0.06867469879518072,
+      "substitutions": 17,
+      "deletions": 1,
+      "insertions": 4,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 1.0463306999881752,
+      "p95_seconds": 1.1468918399856194,
+      "rtf": 0.10086581101583666,
+      "top_substitutions": [
+        {
+          "reference": "25",
+          "hypothesis": "five",
+          "count": 1
+        },
+        {
+          "reference": "30 year",
+          "hypothesis": "thirty years",
+          "count": 1
+        },
+        {
+          "reference": "all nouns",
+          "hypothesis": "hole nowis",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world saf",
+          "count": 1
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "centra",
+          "count": 1
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "thes splendores",
+          "count": 1
+        },
+        {
+          "reference": "juice changes",
+          "hypothesis": "change s",
+          "count": 1
+        },
+        {
+          "reference": "acidic",
+          "hypothesis": "aesthetic",
+          "count": 1
+        },
+        {
+          "reference": "hospital",
+          "hypothesis": "hossitle",
+          "count": 1
+        },
+        {
+          "reference": "including",
+          "hypothesis": "cooling",
+          "count": 1
+        },
+        {
+          "reference": "marianas",
+          "hypothesis": "s",
+          "count": 1
+        },
+        {
+          "reference": "pools",
+          "hypothesis": "poles",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "or",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "twenty",
+          1
+        ],
+        [
+          "trese",
+          1
+        ],
+        [
+          "in",
+          1
+        ],
+        [
+          "marianna",
+          1
+        ]
+      ]
+    },
+    "condition/read speech": {
+      "utterances": 8,
+      "audio_seconds": 70.04,
+      "wer": 0.15384615384615385,
+      "cer": 0.06768558951965066,
+      "substitutions": 18,
+      "deletions": 1,
+      "insertions": 5,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 0.9641346499993233,
+      "p95_seconds": 1.1468454799862229,
+      "rtf": 0.10076643632178905,
+      "top_substitutions": [
+        {
+          "reference": "25",
+          "hypothesis": "five",
+          "count": 1
+        },
+        {
+          "reference": "30 year",
+          "hypothesis": "thirty years",
+          "count": 1
+        },
+        {
+          "reference": "all nouns",
+          "hypothesis": "hole nowis",
+          "count": 1
+        },
+        {
+          "reference": "word sie",
+          "hypothesis": "world saf",
+          "count": 1
+        },
+        {
+          "reference": "sintra",
+          "hypothesis": "centra",
+          "count": 1
+        },
+        {
+          "reference": "its splendours",
+          "hypothesis": "thes splendores",
+          "count": 1
+        },
+        {
+          "reference": "juice changes",
+          "hypothesis": "change s",
+          "count": 1
+        },
+        {
+          "reference": "acidic",
+          "hypothesis": "aesthetic",
+          "count": 1
+        },
+        {
+          "reference": "dinosaurs",
+          "hypothesis": "sors",
+          "count": 1
+        },
+        {
+          "reference": "hospital",
+          "hypothesis": "hossitle",
+          "count": 1
+        },
+        {
+          "reference": "including",
+          "hypothesis": "cooling",
+          "count": 1
+        },
+        {
+          "reference": "marianas",
+          "hypothesis": "s",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "or",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "twenty",
+          1
+        ],
+        [
+          "trese",
+          1
+        ],
+        [
+          "diner",
+          1
+        ],
+        [
+          "in",
+          1
+        ],
+        [
+          "marianna",
+          1
+        ]
+      ]
+    },
+    "duration/under 5s": {
+      "utterances": 1,
+      "audio_seconds": 4.32,
+      "wer": 0.125,
+      "cer": 0.05813953488372093,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 0.42878010001732036,
+      "p95_seconds": 0.42878010001732036,
+      "rtf": 0.09925465278178712,
+      "top_substitutions": [
+        {
+          "reference": "dinosaurs",
+          "hypothesis": "sors",
+          "count": 1
+        }
+      ],
+      "top_deletions": [],
+      "top_insertions": [
+        [
+          "diner",
+          1
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "fleurs-en-test-1003119935936341070",
+      "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year.",
+      "hypothesis": "HOWEVER DUE TO THE SLOW COMMUNICATION CHANNELS STYLES IN THE WEST COULD LAG BEHIND BY TWENTY FIVE TO THIRTY YEARS",
+      "language": "en",
+      "detected_language": null,
+      "lid_applicable": false,
+      "duration": 10.56,
+      "condition": "read speech",
+      "accent": null,
+      "noise": null,
+      "code_switch": null,
+      "elapsed_s": 1.14624279999407
+    },
+    {
+      "id": "fleurs-en-test-10052240106321793346",
+      "reference": "All nouns, alongside the word Sie for you, always begin with a capital letter, even in the middle of a sentence.",
+      "hypothesis": "HOLE NOWIS ALONGSIDE THE WORLD SAF FOR YOU ALWAYS BEGIN WITH A CAPITAL LETTER EVEN IN THE MIDDLE OF A SENTENCE",
+      "language": "en",
+      "detected_language": null,
+      "lid_applicable": false,
+      "duration": 8.76,
+      "condition": "read speech",
+      "accent": null,
+      "noise": null,
+      "code_switch": null,
+      "elapsed_s": 0.8819386000104714
+    },
+    {
+      "id": "fleurs-en-test-10167324587744183095",
+      "reference": "To the north and within easy reach is the romantic and fascinating town of Sintra and which was made famous to foreigners after a glowing account of its splendours recorded by Lord Byron.",
+      "hypothesis": "TO THE NORTH AND WITHIN EASY REACH IS THE ROMANTIC AND FASCINATING TOWN OF CENTRA AND WHICH WAS MADE FAMOUS TO FOREIGNERS AFTER A GLOWING ACCOUNT OF THES SPLENDORES RECORDED BY LORD BYRON",
+      "language": "en",
+      "detected_language": null,
+      "lid_applicable": false,
+      "duration": 11.46,
+      "condition": "read speech",
+      "accent": null,
+      "noise": null,
+      "code_switch": null,
+      "elapsed_s": 1.1471699999819975
+    },
+    {
+      "id": "fleurs-en-test-10197164397713068203",
+      "reference": "The cabbage juice changes color depending on how acidic or basic (alkaline) the chemical is.",
+      "hypothesis": "THE CABBAGE TRESE CHANGE S COLOR DEPENDING ON HOW AESTHETIC BASIC ALKALINE THE CHEMICAL IS",
+      "language": "en",
+      "detected_language": null,
+      "lid_applicable": false,
+      "duration": 5.76,
+      "condition": "read speech",
+      "accent": null,
+      "noise": null,
+      "code_switch": null,
+      "elapsed_s": 0.6122860000177752
+    },
+    {
+      "id": "fleurs-en-test-10233995782544396174",
+      "reference": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+      "hypothesis": "MANY PEOPLE DON'T THINK ABOUT THEM AS DINER SORS BECAUSE THEY HAVE FEATHERS AND CAN FLY",
+      "language": "en",
+      "detected_language": null,
+      "lid_applicable": false,
+      "duration": 4.32,
+      "condition": "read speech",
+      "accent": null,
+      "noise": null,
+      "code_switch": null,
+      "elapsed_s": 0.42878010001732036
+    },
+    {
+      "id": "fleurs-en-test-10235738076911595987",
+      "reference": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+      "hypothesis": "THE HOSSITLE HAS FOLLOWED PROTOCOL FOR INFECTION CONTROL IN COOLING SEPARATING THE PATIENT FROM OTHERS TO PREVENT POSSIBLE INFECTION OF OTHERS",
+      "language": "en",
+      "detected_language": null,
+      "lid_applicable": false,
+      "duration": 11.42,
+      "condition": "read speech",
+      "accent": null,
+      "noise": null,
+      "code_switch": null,
+      "elapsed_s": 1.109840399993118
+    },
+    {
+      "id": "fleurs-en-test-10323357556845456822",
+      "reference": "The Northern Marianas emergency management office said that there were no damages reported in the nation.",
+      "hypothesis": "THE NORTHERN MARIANNA'S EMERGENCY MANAGEMENT OFFICE SAID THAT THERE WERE NO DAMAGES REPORTED IN THE NATION",
+      "language": "en",
+      "detected_language": null,
+      "lid_applicable": false,
+      "duration": 10.8,
+      "condition": "read speech",
+      "accent": null,
+      "noise": null,
+      "code_switch": null,
+      "elapsed_s": 1.0463306999881752
+    },
+    {
+      "id": "fleurs-en-test-10335587906469246566",
+      "reference": "Twentieth century research has shown that there are two pools of genetic variation: hidden and expressed.",
+      "hypothesis": "TWENTIETH CENTURY RESEARCH HAS SHOWN THAT THERE ARE TWO POLES OF GENETIC VARIATION HIDDEN AND EXPRESSED",
+      "language": "en",
+      "detected_language": null,
+      "lid_applicable": false,
+      "duration": 6.96,
+      "condition": "read speech",
+      "accent": null,
+      "noise": null,
+      "code_switch": null,
+      "elapsed_s": 0.685092599975178
+    }
+  ]
+}

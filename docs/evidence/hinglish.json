@@ -1,0 +1,1050 @@
+{
+  "model": "Systran/faster-whisper-tiny",
+  "revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+  "engine": "baseline",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "threads": 4,
+  "model_load_seconds": 1.4237578000174835,
+  "denoise": false,
+  "synthetic_noise_snr_db": null,
+  "peak_process_rss_mib": 311.73046875,
+  "peak_gpu_allocation_mib": null,
+  "manifest_sha256": "e5627b635eb890606adf34e01b67f070f10b0c680f28a37518bf9a74a6858416",
+  "metrics": {
+    "all": {
+      "utterances": 8,
+      "audio_seconds": 78.85,
+      "wer": 1.05,
+      "cer": 0.8661417322834646,
+      "substitutions": 106,
+      "deletions": 20,
+      "insertions": 21,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 2.246216449988424,
+      "p95_seconds": 4.1776216300146185,
+      "rtf": 0.2176799454658216,
+      "top_substitutions": [
+        {
+          "reference": "इस",
+          "hypothesis": "this",
+          "count": 2
+        },
+        {
+          "reference": "लिबर ऑफिस impress में एक प्रस्तुति",
+          "hypothesis": "office in press me 1 3",
+          "count": 1
+        },
+        {
+          "reference": "बनाना और बुनियादी",
+          "hypothesis": "banana and boonyaadhi",
+          "count": 1
+        },
+        {
+          "reference": "के",
+          "hypothesis": "is",
+          "count": 1
+        },
+        {
+          "reference": "tutorial में आपका",
+          "hypothesis": "in this program",
+          "count": 1
+        },
+        {
+          "reference": "में हम impress window के भागों के बारे में सीखेंगे और कैसे स्लाइड इन्सर्ट करें और कॉपी करें फॉन्ट तथा फॉन्ट को फॉर्मेट करना सीखेंगे",
+          "hypothesis": "about the progress of the impress window and how to insert the slide and copy for more information we will try to format the phone",
+          "count": 1
+        },
+        {
+          "reference": "नमस्कार command",
+          "hypothesis": "namaskar kamand",
+          "count": 1
+        },
+        {
+          "reference": "पर spoken",
+          "hypothesis": "per spokane",
+          "count": 1
+        },
+        {
+          "reference": "में आपका स्वागत है",
+          "hypothesis": "rid of your breathing",
+          "count": 1
+        },
+        {
+          "reference": "में हम एक उदाहरण से arguments के साथ",
+          "hypothesis": "will take 1 uddharanse in argyumans s 7",
+          "count": 1
+        },
+        {
+          "reference": "हम blockfig से",
+          "hypothesis": "or say open",
+          "count": 1
+        },
+        {
+          "reference": "एक्सफिग पर चलते है फाइल को चुनते है और फिर ओपन एंट्री बॉक्स में block को एन्टर करे और ओपन प्रेस करे या फिर blockfig पर डबल क्लिक करे",
+          "hypothesis": "enter curry or open press curry yafer block dot fake par double click curry file par save as option kaprayo karham is figure co feed back the names save",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "में",
+          3
+        ],
+        [
+          "के",
+          2
+        ],
+        [
+          "बारे",
+          2
+        ],
+        [
+          "सीखेंगे",
+          2
+        ],
+        [
+          "इस",
+          1
+        ],
+        [
+          "स्वागत",
+          1
+        ],
+        [
+          "है",
+          1
+        ],
+        [
+          "शुरुआत",
+          1
+        ],
+        [
+          "करेंगे",
+          1
+        ],
+        [
+          "जोकी",
+          1
+        ],
+        [
+          "ब्लॉक्स",
+          1
+        ],
+        [
+          "ट्यूटोरियल",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "in",
+          2
+        ],
+        [
+          "we",
+          2
+        ],
+        [
+          "me",
+          2
+        ],
+        [
+          "libar",
+          1
+        ],
+        [
+          "ushwaga",
+          1
+        ],
+        [
+          "thai",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "learn",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "have",
+          1
+        ],
+        [
+          "to",
+          1
+        ]
+      ]
+    },
+    "language/hi": {
+      "utterances": 8,
+      "audio_seconds": 78.85,
+      "wer": 1.05,
+      "cer": 0.8661417322834646,
+      "substitutions": 106,
+      "deletions": 20,
+      "insertions": 21,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 2.246216449988424,
+      "p95_seconds": 4.1776216300146185,
+      "rtf": 0.2176799454658216,
+      "top_substitutions": [
+        {
+          "reference": "इस",
+          "hypothesis": "this",
+          "count": 2
+        },
+        {
+          "reference": "लिबर ऑफिस impress में एक प्रस्तुति",
+          "hypothesis": "office in press me 1 3",
+          "count": 1
+        },
+        {
+          "reference": "बनाना और बुनियादी",
+          "hypothesis": "banana and boonyaadhi",
+          "count": 1
+        },
+        {
+          "reference": "के",
+          "hypothesis": "is",
+          "count": 1
+        },
+        {
+          "reference": "tutorial में आपका",
+          "hypothesis": "in this program",
+          "count": 1
+        },
+        {
+          "reference": "में हम impress window के भागों के बारे में सीखेंगे और कैसे स्लाइड इन्सर्ट करें और कॉपी करें फॉन्ट तथा फॉन्ट को फॉर्मेट करना सीखेंगे",
+          "hypothesis": "about the progress of the impress window and how to insert the slide and copy for more information we will try to format the phone",
+          "count": 1
+        },
+        {
+          "reference": "नमस्कार command",
+          "hypothesis": "namaskar kamand",
+          "count": 1
+        },
+        {
+          "reference": "पर spoken",
+          "hypothesis": "per spokane",
+          "count": 1
+        },
+        {
+          "reference": "में आपका स्वागत है",
+          "hypothesis": "rid of your breathing",
+          "count": 1
+        },
+        {
+          "reference": "में हम एक उदाहरण से arguments के साथ",
+          "hypothesis": "will take 1 uddharanse in argyumans s 7",
+          "count": 1
+        },
+        {
+          "reference": "हम blockfig से",
+          "hypothesis": "or say open",
+          "count": 1
+        },
+        {
+          "reference": "एक्सफिग पर चलते है फाइल को चुनते है और फिर ओपन एंट्री बॉक्स में block को एन्टर करे और ओपन प्रेस करे या फिर blockfig पर डबल क्लिक करे",
+          "hypothesis": "enter curry or open press curry yafer block dot fake par double click curry file par save as option kaprayo karham is figure co feed back the names save",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "में",
+          3
+        ],
+        [
+          "के",
+          2
+        ],
+        [
+          "बारे",
+          2
+        ],
+        [
+          "सीखेंगे",
+          2
+        ],
+        [
+          "इस",
+          1
+        ],
+        [
+          "स्वागत",
+          1
+        ],
+        [
+          "है",
+          1
+        ],
+        [
+          "शुरुआत",
+          1
+        ],
+        [
+          "करेंगे",
+          1
+        ],
+        [
+          "जोकी",
+          1
+        ],
+        [
+          "ब्लॉक्स",
+          1
+        ],
+        [
+          "ट्यूटोरियल",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "in",
+          2
+        ],
+        [
+          "we",
+          2
+        ],
+        [
+          "me",
+          2
+        ],
+        [
+          "libar",
+          1
+        ],
+        [
+          "ushwaga",
+          1
+        ],
+        [
+          "thai",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "learn",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "have",
+          1
+        ],
+        [
+          "to",
+          1
+        ]
+      ]
+    },
+    "duration/5-15s": {
+      "utterances": 7,
+      "audio_seconds": 55.3,
+      "wer": 1.027027027027027,
+      "cer": 0.8222222222222222,
+      "substitutions": 77,
+      "deletions": 20,
+      "insertions": 17,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 2.3701954999996815,
+      "p95_seconds": 4.193923240015283,
+      "rtf": 0.29758841048793067,
+      "top_substitutions": [
+        {
+          "reference": "इस",
+          "hypothesis": "this",
+          "count": 2
+        },
+        {
+          "reference": "लिबर ऑफिस impress में एक प्रस्तुति",
+          "hypothesis": "office in press me 1 3",
+          "count": 1
+        },
+        {
+          "reference": "बनाना और बुनियादी",
+          "hypothesis": "banana and boonyaadhi",
+          "count": 1
+        },
+        {
+          "reference": "के",
+          "hypothesis": "is",
+          "count": 1
+        },
+        {
+          "reference": "tutorial में आपका",
+          "hypothesis": "in this program",
+          "count": 1
+        },
+        {
+          "reference": "में हम impress window के भागों के बारे में सीखेंगे और कैसे स्लाइड इन्सर्ट करें और कॉपी करें फॉन्ट तथा फॉन्ट को फॉर्मेट करना सीखेंगे",
+          "hypothesis": "about the progress of the impress window and how to insert the slide and copy for more information we will try to format the phone",
+          "count": 1
+        },
+        {
+          "reference": "नमस्कार command",
+          "hypothesis": "namaskar kamand",
+          "count": 1
+        },
+        {
+          "reference": "पर spoken",
+          "hypothesis": "per spokane",
+          "count": 1
+        },
+        {
+          "reference": "में आपका स्वागत है",
+          "hypothesis": "rid of your breathing",
+          "count": 1
+        },
+        {
+          "reference": "में हम एक उदाहरण से arguments के साथ",
+          "hypothesis": "will take 1 uddharanse in argyumans s 7",
+          "count": 1
+        },
+        {
+          "reference": "हम blockfig से",
+          "hypothesis": "or say open",
+          "count": 1
+        },
+        {
+          "reference": "लिबर ऑफिस impress में custom",
+          "hypothesis": "libar office in press me",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "में",
+          3
+        ],
+        [
+          "के",
+          2
+        ],
+        [
+          "बारे",
+          2
+        ],
+        [
+          "सीखेंगे",
+          2
+        ],
+        [
+          "इस",
+          1
+        ],
+        [
+          "स्वागत",
+          1
+        ],
+        [
+          "है",
+          1
+        ],
+        [
+          "शुरुआत",
+          1
+        ],
+        [
+          "करेंगे",
+          1
+        ],
+        [
+          "जोकी",
+          1
+        ],
+        [
+          "ब्लॉक्स",
+          1
+        ],
+        [
+          "ट्यूटोरियल",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "in",
+          2
+        ],
+        [
+          "we",
+          2
+        ],
+        [
+          "libar",
+          1
+        ],
+        [
+          "ushwaga",
+          1
+        ],
+        [
+          "thai",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "learn",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "have",
+          1
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "get",
+          1
+        ]
+      ]
+    },
+    "condition/technical tutorial": {
+      "utterances": 8,
+      "audio_seconds": 78.85,
+      "wer": 1.05,
+      "cer": 0.8661417322834646,
+      "substitutions": 106,
+      "deletions": 20,
+      "insertions": 21,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 2.246216449988424,
+      "p95_seconds": 4.1776216300146185,
+      "rtf": 0.2176799454658216,
+      "top_substitutions": [
+        {
+          "reference": "इस",
+          "hypothesis": "this",
+          "count": 2
+        },
+        {
+          "reference": "लिबर ऑफिस impress में एक प्रस्तुति",
+          "hypothesis": "office in press me 1 3",
+          "count": 1
+        },
+        {
+          "reference": "बनाना और बुनियादी",
+          "hypothesis": "banana and boonyaadhi",
+          "count": 1
+        },
+        {
+          "reference": "के",
+          "hypothesis": "is",
+          "count": 1
+        },
+        {
+          "reference": "tutorial में आपका",
+          "hypothesis": "in this program",
+          "count": 1
+        },
+        {
+          "reference": "में हम impress window के भागों के बारे में सीखेंगे और कैसे स्लाइड इन्सर्ट करें और कॉपी करें फॉन्ट तथा फॉन्ट को फॉर्मेट करना सीखेंगे",
+          "hypothesis": "about the progress of the impress window and how to insert the slide and copy for more information we will try to format the phone",
+          "count": 1
+        },
+        {
+          "reference": "नमस्कार command",
+          "hypothesis": "namaskar kamand",
+          "count": 1
+        },
+        {
+          "reference": "पर spoken",
+          "hypothesis": "per spokane",
+          "count": 1
+        },
+        {
+          "reference": "में आपका स्वागत है",
+          "hypothesis": "rid of your breathing",
+          "count": 1
+        },
+        {
+          "reference": "में हम एक उदाहरण से arguments के साथ",
+          "hypothesis": "will take 1 uddharanse in argyumans s 7",
+          "count": 1
+        },
+        {
+          "reference": "हम blockfig से",
+          "hypothesis": "or say open",
+          "count": 1
+        },
+        {
+          "reference": "एक्सफिग पर चलते है फाइल को चुनते है और फिर ओपन एंट्री बॉक्स में block को एन्टर करे और ओपन प्रेस करे या फिर blockfig पर डबल क्लिक करे",
+          "hypothesis": "enter curry or open press curry yafer block dot fake par double click curry file par save as option kaprayo karham is figure co feed back the names save",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "में",
+          3
+        ],
+        [
+          "के",
+          2
+        ],
+        [
+          "बारे",
+          2
+        ],
+        [
+          "सीखेंगे",
+          2
+        ],
+        [
+          "इस",
+          1
+        ],
+        [
+          "स्वागत",
+          1
+        ],
+        [
+          "है",
+          1
+        ],
+        [
+          "शुरुआत",
+          1
+        ],
+        [
+          "करेंगे",
+          1
+        ],
+        [
+          "जोकी",
+          1
+        ],
+        [
+          "ब्लॉक्स",
+          1
+        ],
+        [
+          "ट्यूटोरियल",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "in",
+          2
+        ],
+        [
+          "we",
+          2
+        ],
+        [
+          "me",
+          2
+        ],
+        [
+          "libar",
+          1
+        ],
+        [
+          "ushwaga",
+          1
+        ],
+        [
+          "thai",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "learn",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "have",
+          1
+        ],
+        [
+          "to",
+          1
+        ]
+      ]
+    },
+    "code_switch/Hinglish": {
+      "utterances": 8,
+      "audio_seconds": 78.85,
+      "wer": 1.05,
+      "cer": 0.8661417322834646,
+      "substitutions": 106,
+      "deletions": 20,
+      "insertions": 21,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 2.246216449988424,
+      "p95_seconds": 4.1776216300146185,
+      "rtf": 0.2176799454658216,
+      "top_substitutions": [
+        {
+          "reference": "इस",
+          "hypothesis": "this",
+          "count": 2
+        },
+        {
+          "reference": "लिबर ऑफिस impress में एक प्रस्तुति",
+          "hypothesis": "office in press me 1 3",
+          "count": 1
+        },
+        {
+          "reference": "बनाना और बुनियादी",
+          "hypothesis": "banana and boonyaadhi",
+          "count": 1
+        },
+        {
+          "reference": "के",
+          "hypothesis": "is",
+          "count": 1
+        },
+        {
+          "reference": "tutorial में आपका",
+          "hypothesis": "in this program",
+          "count": 1
+        },
+        {
+          "reference": "में हम impress window के भागों के बारे में सीखेंगे और कैसे स्लाइड इन्सर्ट करें और कॉपी करें फॉन्ट तथा फॉन्ट को फॉर्मेट करना सीखेंगे",
+          "hypothesis": "about the progress of the impress window and how to insert the slide and copy for more information we will try to format the phone",
+          "count": 1
+        },
+        {
+          "reference": "नमस्कार command",
+          "hypothesis": "namaskar kamand",
+          "count": 1
+        },
+        {
+          "reference": "पर spoken",
+          "hypothesis": "per spokane",
+          "count": 1
+        },
+        {
+          "reference": "में आपका स्वागत है",
+          "hypothesis": "rid of your breathing",
+          "count": 1
+        },
+        {
+          "reference": "में हम एक उदाहरण से arguments के साथ",
+          "hypothesis": "will take 1 uddharanse in argyumans s 7",
+          "count": 1
+        },
+        {
+          "reference": "हम blockfig से",
+          "hypothesis": "or say open",
+          "count": 1
+        },
+        {
+          "reference": "एक्सफिग पर चलते है फाइल को चुनते है और फिर ओपन एंट्री बॉक्स में block को एन्टर करे और ओपन प्रेस करे या फिर blockfig पर डबल क्लिक करे",
+          "hypothesis": "enter curry or open press curry yafer block dot fake par double click curry file par save as option kaprayo karham is figure co feed back the names save",
+          "count": 1
+        }
+      ],
+      "top_deletions": [
+        [
+          "में",
+          3
+        ],
+        [
+          "के",
+          2
+        ],
+        [
+          "बारे",
+          2
+        ],
+        [
+          "सीखेंगे",
+          2
+        ],
+        [
+          "इस",
+          1
+        ],
+        [
+          "स्वागत",
+          1
+        ],
+        [
+          "है",
+          1
+        ],
+        [
+          "शुरुआत",
+          1
+        ],
+        [
+          "करेंगे",
+          1
+        ],
+        [
+          "जोकी",
+          1
+        ],
+        [
+          "ब्लॉक्स",
+          1
+        ],
+        [
+          "ट्यूटोरियल",
+          1
+        ]
+      ],
+      "top_insertions": [
+        [
+          "in",
+          2
+        ],
+        [
+          "we",
+          2
+        ],
+        [
+          "me",
+          2
+        ],
+        [
+          "libar",
+          1
+        ],
+        [
+          "ushwaga",
+          1
+        ],
+        [
+          "thai",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "learn",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "have",
+          1
+        ],
+        [
+          "to",
+          1
+        ]
+      ]
+    },
+    "duration/15s+": {
+      "utterances": 1,
+      "audio_seconds": 23.55,
+      "wer": 1.1379310344827587,
+      "cer": 1.0757575757575757,
+      "substitutions": 29,
+      "deletions": 0,
+      "insertions": 4,
+      "lid_accuracy": null,
+      "lid_samples": 0,
+      "p50_seconds": 0.7074245999974664,
+      "p95_seconds": 0.7074245999974664,
+      "rtf": 0.03003926114638923,
+      "top_substitutions": [
+        {
+          "reference": "एक्सफिग पर चलते है फाइल को चुनते है और फिर ओपन एंट्री बॉक्स में block को एन्टर करे और ओपन प्रेस करे या फिर blockfig पर डबल क्लिक करे",
+          "hypothesis": "enter curry or open press curry yafer block dot fake par double click curry file par save as option kaprayo karham is figure co feed back the names save",
+          "count": 1
+        }
+      ],
+      "top_deletions": [],
+      "top_insertions": [
+        [
+          "entry",
+          1
+        ],
+        [
+          "box",
+          1
+        ],
+        [
+          "me",
+          1
+        ],
+        [
+          "blocko",
+          1
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "mucs-hi-103085_w5Jyq3XMbb3WwiKQ_0000",
+      "reference": "लिबर ऑफिस impress में एक प्रस्तुति document बनाना और बुनियादी formatting के इस spoken tutorial में आपका स्वागत है",
+      "hypothesis": "Libar office in press me, 1-3 document banana and boonyaadhi formatting is spoken in this program.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 8.275,
+      "condition": "technical tutorial",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hinglish",
+      "elapsed_s": 2.5113431999925524
+    },
+    {
+      "id": "mucs-hi-103085_w5Jyq3XMbb3WwiKQ_0001",
+      "reference": "इस tutorial में हम impress window के भागों के बारे में सीखेंगे और कैसे स्लाइड इन्सर्ट करें और कॉपी करें फॉन्ट तथा फॉन्ट को फॉर्मेट करना सीखेंगे",
+      "hypothesis": "ushwaga thai. In this tutorial, we will learn about the progress of the impress window and how to insert the slide and copy. For more information, we will try to format the phone.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 13.55,
+      "condition": "technical tutorial",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hinglish",
+      "elapsed_s": 4.291732900019269
+    },
+    {
+      "id": "mucs-hi-103725_UO5ZLDtkc8QMi9Hk_0000",
+      "reference": "नमस्कार ! command line arguments पर spoken tutorial में आपका स्वागत है",
+      "hypothesis": "Namaskar, Kamand Line Arguments Per Spokane Tutorial Then you have to get rid of your breathing.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 6.55,
+      "condition": "technical tutorial",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hinglish",
+      "elapsed_s": 2.3701954999996815
+    },
+    {
+      "id": "mucs-hi-103725_UO5ZLDtkc8QMi9Hk_0001",
+      "reference": "इस tutorial में हम एक उदाहरण से arguments के साथ main function के बारे में सीखेंगे",
+      "hypothesis": "In this tutorial, we will take 1 Uddharanse, in Argyumans's 7 main function.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 8.55,
+      "condition": "technical tutorial",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hinglish",
+      "elapsed_s": 3.965700700005982
+    },
+    {
+      "id": "mucs-hi-118638_nJfFvNUB8tQkaGgp_0005",
+      "reference": "हम blockfig से शुरुआत करेंगे जोकी ब्लॉक्स ट्यूटोरियल में बनाए थे",
+      "hypothesis": "or say open.",
+      "language": "hi",
+      "detected_language": "en",
+      "lid_applicable": true,
+      "duration": 5.55,
+      "condition": "technical tutorial",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hinglish",
+      "elapsed_s": 0.5956248999864329
+    },
+    {
+      "id": "mucs-hi-118638_nJfFvNUB8tQkaGgp_0006",
+      "reference": "एक्सफिग पर चलते है फाइल को चुनते है और फिर ओपन एंट्री बॉक्स में block को एन्टर करे और ओपन प्रेस करे या फिर blockfig पर डबल क्लिक करे",
+      "hypothesis": "Entry box me. Blocko enter curry or open press curry. Yafer Block dot fake par double click curry. File par save as option kaprayo. Karham is figure co feed back the names save.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 23.55,
+      "condition": "technical tutorial",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hinglish",
+      "elapsed_s": 0.7074245999974664
+    },
+    {
+      "id": "mucs-hi-124478_x8iijxWeCf26KNpC_0000",
+      "reference": "लिबर ऑफिस impress में custom animation custom animation पर spoken tutorial में आपका स्वागत है",
+      "hypothesis": "Libar office in press me, custom animation per spoken tutorial me abka saga thya. Ist tutorial me.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 7.275,
+      "condition": "technical tutorial",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hinglish",
+      "elapsed_s": 0.5998045000014827
+    },
+    {
+      "id": "mucs-hi-124478_x8iijxWeCf26KNpC_0001",
+      "reference": "इस tutorial में हम impress में custom animation के बारे में सीखेंगे",
+      "hypothesis": "We will see you in the next video.",
+      "language": "hi",
+      "detected_language": "hi",
+      "lid_applicable": true,
+      "duration": 5.55,
+      "condition": "technical tutorial",
+      "accent": null,
+      "noise": null,
+      "code_switch": "Hinglish",
+      "elapsed_s": 2.122237399977166
+    }
+  ]
+}

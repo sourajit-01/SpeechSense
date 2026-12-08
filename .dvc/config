@@ -1,0 +1,4 @@
+[core]
+    autostage = false
+    analytics = false
+    no_scm = true

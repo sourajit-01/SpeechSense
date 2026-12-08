@@ -1,0 +1,182 @@
+{
+  "criterion": "lowest validation cross-entropy",
+  "trials": [
+    {
+      "manifest_sha256": "3fb573dcd5181f415e932d2bccf10ce93471c2d221f31da5f37b853382f4a5f8",
+      "base": "openai/whisper-tiny",
+      "seed": 17,
+      "lr": 0.0002,
+      "rank": 8,
+      "batch": 2,
+      "accumulate": 2,
+      "epochs": 2,
+      "augment": true,
+      "name": "Whisper tiny decoder LoRA",
+      "model_revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "data": {
+        "bn/test": {
+          "count": 8,
+          "seconds": 101.94,
+          "speaker_ids_present": 0,
+          "tokens": 152
+        },
+        "bn/train": {
+          "count": 12,
+          "seconds": 141.42,
+          "speaker_ids_present": 0,
+          "tokens": 225
+        },
+        "bn/validation": {
+          "count": 3,
+          "seconds": 38.64,
+          "speaker_ids_present": 0,
+          "tokens": 53
+        },
+        "en/test": {
+          "count": 8,
+          "seconds": 70.04,
+          "speaker_ids_present": 0,
+          "tokens": 156
+        },
+        "en/train": {
+          "count": 12,
+          "seconds": 117.8,
+          "speaker_ids_present": 0,
+          "tokens": 230
+        },
+        "en/validation": {
+          "count": 3,
+          "seconds": 30.84,
+          "speaker_ids_present": 0,
+          "tokens": 69
+        },
+        "hi/test": {
+          "count": 8,
+          "seconds": 92.16,
+          "speaker_ids_present": 0,
+          "tokens": 208
+        },
+        "hi/train": {
+          "count": 12,
+          "seconds": 162.12,
+          "speaker_ids_present": 0,
+          "tokens": 345
+        },
+        "hi/validation": {
+          "count": 3,
+          "seconds": 43.86,
+          "speaker_ids_present": 0,
+          "tokens": 91
+        }
+      },
+      "device": "cpu",
+      "trainable_parameters": 98304,
+      "total_parameters": 37858944,
+      "best_validation_loss": 1.782178807258606,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.9259916808870103,
+          "validation_loss": 1.7998573064804078,
+          "lr": 0.00010588235294117647
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.7864487767219543,
+          "validation_loss": 1.782178807258606,
+          "lr": 0.0
+        }
+      ],
+      "elapsed_seconds": 45.718
+    },
+    {
+      "manifest_sha256": "3fb573dcd5181f415e932d2bccf10ce93471c2d221f31da5f37b853382f4a5f8",
+      "base": "openai/whisper-tiny",
+      "seed": 17,
+      "lr": 0.0004,
+      "rank": 8,
+      "batch": 2,
+      "accumulate": 2,
+      "epochs": 2,
+      "augment": true,
+      "name": "Whisper tiny decoder LoRA",
+      "model_revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "data": {
+        "bn/test": {
+          "count": 8,
+          "seconds": 101.94,
+          "speaker_ids_present": 0,
+          "tokens": 152
+        },
+        "bn/train": {
+          "count": 12,
+          "seconds": 141.42,
+          "speaker_ids_present": 0,
+          "tokens": 225
+        },
+        "bn/validation": {
+          "count": 3,
+          "seconds": 38.64,
+          "speaker_ids_present": 0,
+          "tokens": 53
+        },
+        "en/test": {
+          "count": 8,
+          "seconds": 70.04,
+          "speaker_ids_present": 0,
+          "tokens": 156
+        },
+        "en/train": {
+          "count": 12,
+          "seconds": 117.8,
+          "speaker_ids_present": 0,
+          "tokens": 230
+        },
+        "en/validation": {
+          "count": 3,
+          "seconds": 30.84,
+          "speaker_ids_present": 0,
+          "tokens": 69
+        },
+        "hi/test": {
+          "count": 8,
+          "seconds": 92.16,
+          "speaker_ids_present": 0,
+          "tokens": 208
+        },
+        "hi/train": {
+          "count": 12,
+          "seconds": 162.12,
+          "speaker_ids_present": 0,
+          "tokens": 345
+        },
+        "hi/validation": {
+          "count": 3,
+          "seconds": 43.86,
+          "speaker_ids_present": 0,
+          "tokens": 91
+        }
+      },
+      "device": "cpu",
+      "trainable_parameters": 98304,
+      "total_parameters": 37858944,
+      "best_validation_loss": 1.7416911482810975,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.9137945936785803,
+          "validation_loss": 1.7755455136299134,
+          "lr": 0.00021176470588235295
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.7437697019841936,
+          "validation_loss": 1.7416911482810975,
+          "lr": 0.0
+        }
+      ],
+      "elapsed_seconds": 62.366
+    }
+  ],
+  "selected_learning_rate": 0.0004
+}

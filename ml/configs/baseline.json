@@ -1,0 +1,10 @@
+{
+  "seed": 17,
+  "sample_rate": 16000,
+  "window_seconds": 24,
+  "window_context_seconds": 4,
+  "baseline": "Systran/faster-whisper-tiny",
+  "training_base": "openai/whisper-tiny",
+  "english_comparator": "facebook/wav2vec2-base-960h",
+  "initial_evaluation_languages": ["en", "hi", "bn"]
+}
